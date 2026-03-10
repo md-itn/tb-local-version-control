@@ -1,0 +1,651 @@
+{
+  "entityType" : "DEVICE_PROFILE",
+  "entity" : {
+    "default" : false,
+    "defaultDashboardId" : null,
+    "defaultEdgeRuleChainId" : null,
+    "defaultQueueName" : null,
+    "defaultRuleChainId" : {
+      "entityType" : "RULE_CHAIN",
+      "id" : "fdf4fb00-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "description" : "",
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "fe0045a0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "image" : "tb-image;/api/images/tenant/water-pump.svg",
+    "name" : "Water pump",
+    "profileData" : {
+      "alarms" : null,
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "provisionConfiguration" : {
+        "type" : "DISABLED",
+        "provisionDeviceSecret" : null
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "provisionDeviceKey" : null,
+    "provisionType" : "DISABLED",
+    "softwareId" : null,
+    "transportType" : "DEFAULT",
+    "type" : "DEFAULT"
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ {
+    "configuration" : {
+      "type" : "ALARM",
+      "arguments" : {
+        "powerConsumption" : {
+          "refEntityKey" : {
+            "key" : "powerConsumption",
+            "type" : "TS_LATEST"
+          }
+        },
+        "running" : {
+          "refEntityKey" : {
+            "key" : "running",
+            "type" : "TS_LATEST"
+          }
+        }
+      },
+      "clearRule" : {
+        "alarmDetails" : null,
+        "condition" : {
+          "type" : "SIMPLE",
+          "expression" : {
+            "type" : "SIMPLE",
+            "filters" : [ {
+              "argument" : "powerConsumption",
+              "operation" : "AND",
+              "predicates" : [ {
+                "type" : "NUMERIC",
+                "operation" : "GREATER_OR_EQUAL",
+                "value" : {
+                  "dynamicValueArgument" : null,
+                  "staticValue" : 50.0
+                }
+              }, {
+                "type" : "COMPLEX",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "LESS",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 150.0
+                  }
+                } ]
+              } ],
+              "valueType" : "NUMERIC"
+            } ],
+            "operation" : "AND"
+          },
+          "schedule" : null
+        },
+        "dashboardId" : null
+      },
+      "createRules" : {
+        "WARNING" : {
+          "alarmDetails" : null,
+          "condition" : {
+            "type" : "SIMPLE",
+            "expression" : {
+              "type" : "SIMPLE",
+              "filters" : [ {
+                "argument" : "running",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "EQUAL",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 1.0
+                  }
+                } ],
+                "valueType" : "NUMERIC"
+              }, {
+                "argument" : "powerConsumption",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "COMPLEX",
+                  "operation" : "OR",
+                  "predicates" : [ {
+                    "type" : "COMPLEX",
+                    "operation" : "AND",
+                    "predicates" : [ {
+                      "type" : "NUMERIC",
+                      "operation" : "GREATER_OR_EQUAL",
+                      "value" : {
+                        "dynamicValueArgument" : null,
+                        "staticValue" : 0.0
+                      }
+                    }, {
+                      "type" : "NUMERIC",
+                      "operation" : "LESS",
+                      "value" : {
+                        "dynamicValueArgument" : null,
+                        "staticValue" : 50.0
+                      }
+                    } ]
+                  }, {
+                    "type" : "NUMERIC",
+                    "operation" : "GREATER_OR_EQUAL",
+                    "value" : {
+                      "dynamicValueArgument" : null,
+                      "staticValue" : 150.0
+                    }
+                  } ]
+                } ],
+                "valueType" : "NUMERIC"
+              } ],
+              "operation" : "AND"
+            },
+            "schedule" : null
+          },
+          "dashboardId" : null
+        }
+      },
+      "output" : null,
+      "propagate" : false,
+      "propagateRelationTypes" : null,
+      "propagateToOwner" : false,
+      "propagateToOwnerHierarchy" : false,
+      "propagateToTenant" : false
+    },
+    "configurationVersion" : 0,
+    "debugSettings" : {
+      "allEnabled" : false,
+      "allEnabledUntil" : 1773044969130,
+      "failuresEnabled" : true
+    },
+    "name" : "Power consumption",
+    "tenantId" : {
+      "entityType" : "TENANT",
+      "id" : "3e671e50-3935-11ef-b492-e3e7cf2be7ec"
+    },
+    "type" : "ALARM"
+  }, {
+    "configuration" : {
+      "type" : "ALARM",
+      "arguments" : {
+        "rotationSpeed" : {
+          "refEntityKey" : {
+            "key" : "rotationSpeed",
+            "type" : "TS_LATEST"
+          }
+        },
+        "running" : {
+          "refEntityKey" : {
+            "key" : "running",
+            "type" : "TS_LATEST"
+          }
+        }
+      },
+      "clearRule" : {
+        "alarmDetails" : null,
+        "condition" : {
+          "type" : "SIMPLE",
+          "expression" : {
+            "type" : "SIMPLE",
+            "filters" : [ {
+              "argument" : "rotationSpeed",
+              "operation" : "AND",
+              "predicates" : [ {
+                "type" : "NUMERIC",
+                "operation" : "GREATER_OR_EQUAL",
+                "value" : {
+                  "dynamicValueArgument" : null,
+                  "staticValue" : 1000.0
+                }
+              }, {
+                "type" : "COMPLEX",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "LESS",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 3000.0
+                  }
+                } ]
+              } ],
+              "valueType" : "NUMERIC"
+            } ],
+            "operation" : "AND"
+          },
+          "schedule" : null
+        },
+        "dashboardId" : null
+      },
+      "createRules" : {
+        "CRITICAL" : {
+          "alarmDetails" : null,
+          "condition" : {
+            "type" : "SIMPLE",
+            "expression" : {
+              "type" : "SIMPLE",
+              "filters" : [ {
+                "argument" : "running",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "EQUAL",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 1.0
+                  }
+                } ],
+                "valueType" : "NUMERIC"
+              }, {
+                "argument" : "rotationSpeed",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "COMPLEX",
+                  "operation" : "OR",
+                  "predicates" : [ {
+                    "type" : "COMPLEX",
+                    "operation" : "AND",
+                    "predicates" : [ {
+                      "type" : "NUMERIC",
+                      "operation" : "GREATER_OR_EQUAL",
+                      "value" : {
+                        "dynamicValueArgument" : null,
+                        "staticValue" : 0.0
+                      }
+                    }, {
+                      "type" : "NUMERIC",
+                      "operation" : "LESS",
+                      "value" : {
+                        "dynamicValueArgument" : null,
+                        "staticValue" : 800.0
+                      }
+                    } ]
+                  }, {
+                    "type" : "NUMERIC",
+                    "operation" : "GREATER_OR_EQUAL",
+                    "value" : {
+                      "dynamicValueArgument" : null,
+                      "staticValue" : 3200.0
+                    }
+                  } ]
+                } ],
+                "valueType" : "NUMERIC"
+              } ],
+              "operation" : "AND"
+            },
+            "schedule" : null
+          },
+          "dashboardId" : null
+        },
+        "WARNING" : {
+          "alarmDetails" : null,
+          "condition" : {
+            "type" : "SIMPLE",
+            "expression" : {
+              "type" : "SIMPLE",
+              "filters" : [ {
+                "argument" : "running",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "EQUAL",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 1.0
+                  }
+                } ],
+                "valueType" : "NUMERIC"
+              }, {
+                "argument" : "rotationSpeed",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "COMPLEX",
+                  "operation" : "OR",
+                  "predicates" : [ {
+                    "type" : "COMPLEX",
+                    "operation" : "AND",
+                    "predicates" : [ {
+                      "type" : "NUMERIC",
+                      "operation" : "GREATER_OR_EQUAL",
+                      "value" : {
+                        "dynamicValueArgument" : null,
+                        "staticValue" : 800.0
+                      }
+                    }, {
+                      "type" : "NUMERIC",
+                      "operation" : "LESS",
+                      "value" : {
+                        "dynamicValueArgument" : null,
+                        "staticValue" : 1000.0
+                      }
+                    } ]
+                  }, {
+                    "type" : "COMPLEX",
+                    "operation" : "AND",
+                    "predicates" : [ {
+                      "type" : "NUMERIC",
+                      "operation" : "GREATER_OR_EQUAL",
+                      "value" : {
+                        "dynamicValueArgument" : null,
+                        "staticValue" : 3000.0
+                      }
+                    }, {
+                      "type" : "NUMERIC",
+                      "operation" : "LESS",
+                      "value" : {
+                        "dynamicValueArgument" : null,
+                        "staticValue" : 3200.0
+                      }
+                    } ]
+                  } ]
+                } ],
+                "valueType" : "NUMERIC"
+              } ],
+              "operation" : "AND"
+            },
+            "schedule" : null
+          },
+          "dashboardId" : null
+        }
+      },
+      "output" : null,
+      "propagate" : false,
+      "propagateRelationTypes" : null,
+      "propagateToOwner" : false,
+      "propagateToOwnerHierarchy" : false,
+      "propagateToTenant" : false
+    },
+    "configurationVersion" : 0,
+    "debugSettings" : {
+      "allEnabled" : false,
+      "allEnabledUntil" : 1773044969135,
+      "failuresEnabled" : true
+    },
+    "name" : "Rotation speed",
+    "tenantId" : {
+      "entityType" : "TENANT",
+      "id" : "3e671e50-3935-11ef-b492-e3e7cf2be7ec"
+    },
+    "type" : "ALARM"
+  }, {
+    "configuration" : {
+      "type" : "ALARM",
+      "arguments" : {
+        "running" : {
+          "refEntityKey" : {
+            "key" : "running",
+            "type" : "TS_LATEST"
+          }
+        },
+        "temperature" : {
+          "refEntityKey" : {
+            "key" : "temperature",
+            "type" : "TS_LATEST"
+          }
+        }
+      },
+      "clearRule" : {
+        "alarmDetails" : null,
+        "condition" : {
+          "type" : "SIMPLE",
+          "expression" : {
+            "type" : "SIMPLE",
+            "filters" : [ {
+              "argument" : "temperature",
+              "operation" : "AND",
+              "predicates" : [ {
+                "type" : "NUMERIC",
+                "operation" : "GREATER_OR_EQUAL",
+                "value" : {
+                  "dynamicValueArgument" : null,
+                  "staticValue" : 20.0
+                }
+              }, {
+                "type" : "COMPLEX",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "LESS",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 80.0
+                  }
+                } ]
+              } ],
+              "valueType" : "NUMERIC"
+            } ],
+            "operation" : "AND"
+          },
+          "schedule" : null
+        },
+        "dashboardId" : null
+      },
+      "createRules" : {
+        "CRITICAL" : {
+          "alarmDetails" : null,
+          "condition" : {
+            "type" : "SIMPLE",
+            "expression" : {
+              "type" : "SIMPLE",
+              "filters" : [ {
+                "argument" : "running",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "EQUAL",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 1.0
+                  }
+                } ],
+                "valueType" : "NUMERIC"
+              }, {
+                "argument" : "temperature",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "GREATER_OR_EQUAL",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 80.0
+                  }
+                } ],
+                "valueType" : "NUMERIC"
+              } ],
+              "operation" : "AND"
+            },
+            "schedule" : null
+          },
+          "dashboardId" : null
+        },
+        "WARNING" : {
+          "alarmDetails" : null,
+          "condition" : {
+            "type" : "SIMPLE",
+            "expression" : {
+              "type" : "SIMPLE",
+              "filters" : [ {
+                "argument" : "running",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "EQUAL",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 1.0
+                  }
+                } ],
+                "valueType" : "NUMERIC"
+              }, {
+                "argument" : "temperature",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "GREATER_OR_EQUAL",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 0.0
+                  }
+                }, {
+                  "type" : "COMPLEX",
+                  "operation" : "AND",
+                  "predicates" : [ {
+                    "type" : "NUMERIC",
+                    "operation" : "LESS",
+                    "value" : {
+                      "dynamicValueArgument" : null,
+                      "staticValue" : 20.0
+                    }
+                  } ]
+                } ],
+                "valueType" : "NUMERIC"
+              } ],
+              "operation" : "AND"
+            },
+            "schedule" : null
+          },
+          "dashboardId" : null
+        }
+      },
+      "output" : null,
+      "propagate" : false,
+      "propagateRelationTypes" : null,
+      "propagateToOwner" : false,
+      "propagateToOwnerHierarchy" : false,
+      "propagateToTenant" : false
+    },
+    "configurationVersion" : 0,
+    "debugSettings" : {
+      "allEnabled" : false,
+      "allEnabledUntil" : 1773044969147,
+      "failuresEnabled" : true
+    },
+    "name" : "Temperature",
+    "tenantId" : {
+      "entityType" : "TENANT",
+      "id" : "3e671e50-3935-11ef-b492-e3e7cf2be7ec"
+    },
+    "type" : "ALARM"
+  }, {
+    "configuration" : {
+      "type" : "ALARM",
+      "arguments" : {
+        "running" : {
+          "refEntityKey" : {
+            "key" : "running",
+            "type" : "TS_LATEST"
+          }
+        },
+        "vibration" : {
+          "refEntityKey" : {
+            "key" : "vibration",
+            "type" : "TS_LATEST"
+          }
+        }
+      },
+      "clearRule" : {
+        "alarmDetails" : null,
+        "condition" : {
+          "type" : "SIMPLE",
+          "expression" : {
+            "type" : "SIMPLE",
+            "filters" : [ {
+              "argument" : "vibration",
+              "operation" : "AND",
+              "predicates" : [ {
+                "type" : "NUMERIC",
+                "operation" : "LESS",
+                "value" : {
+                  "dynamicValueArgument" : null,
+                  "staticValue" : 5.0
+                }
+              }, {
+                "type" : "COMPLEX",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "GREATER_OR_EQUAL",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 0.0
+                  }
+                } ]
+              } ],
+              "valueType" : "NUMERIC"
+            } ],
+            "operation" : "AND"
+          },
+          "schedule" : null
+        },
+        "dashboardId" : null
+      },
+      "createRules" : {
+        "CRITICAL" : {
+          "alarmDetails" : null,
+          "condition" : {
+            "type" : "SIMPLE",
+            "expression" : {
+              "type" : "SIMPLE",
+              "filters" : [ {
+                "argument" : "running",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "EQUAL",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 1.0
+                  }
+                } ],
+                "valueType" : "NUMERIC"
+              }, {
+                "argument" : "vibration",
+                "operation" : "AND",
+                "predicates" : [ {
+                  "type" : "NUMERIC",
+                  "operation" : "GREATER_OR_EQUAL",
+                  "value" : {
+                    "dynamicValueArgument" : null,
+                    "staticValue" : 5.0
+                  }
+                } ],
+                "valueType" : "NUMERIC"
+              } ],
+              "operation" : "AND"
+            },
+            "schedule" : null
+          },
+          "dashboardId" : null
+        }
+      },
+      "output" : null,
+      "propagate" : false,
+      "propagateRelationTypes" : null,
+      "propagateToOwner" : false,
+      "propagateToOwnerHierarchy" : false,
+      "propagateToTenant" : false
+    },
+    "configurationVersion" : 0,
+    "debugSettings" : {
+      "allEnabled" : false,
+      "allEnabledUntil" : 1773044969151,
+      "failuresEnabled" : true
+    },
+    "name" : "Vibration",
+    "tenantId" : {
+      "entityType" : "TENANT",
+      "id" : "3e671e50-3935-11ef-b492-e3e7cf2be7ec"
+    },
+    "type" : "ALARM"
+  } ]
+}

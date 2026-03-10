@@ -1,0 +1,29 @@
+{
+  "entityType" : "AI_MODEL",
+  "entity" : {
+    "configuration" : {
+      "contextLength" : null,
+      "maxOutputTokens" : null,
+      "maxRetries" : null,
+      "modelId" : "gemma3:4b",
+      "modelType" : "CHAT",
+      "providerConfig" : {
+        "auth" : {
+          "type" : "NONE"
+        },
+        "baseUrl" : "http://localhost:11434"
+      },
+      "provider" : "OLLAMA",
+      "temperature" : null,
+      "timeoutSeconds" : null,
+      "topK" : null,
+      "topP" : null
+    },
+    "externalId" : null,
+    "name" : "Ollama Desktop",
+    "id" : {
+      "entityType" : "AI_MODEL",
+      "id" : "a50c0fc0-e579-11f0-be85-29db3b9b7f7a"
+    }
+  }
+}

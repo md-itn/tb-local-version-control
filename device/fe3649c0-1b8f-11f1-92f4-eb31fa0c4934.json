@@ -1,0 +1,86 @@
+{
+  "entityType" : "DEVICE",
+  "entity" : {
+    "additionalInfo" : null,
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "13814000-1dd2-11b2-8080-808080808080"
+    },
+    "deviceData" : {
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "deviceProfileId" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "fdff8250-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE",
+      "id" : "fe3649c0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "label" : null,
+    "name" : "Drain valve",
+    "ownerId" : null,
+    "softwareId" : null,
+    "type" : "Valve"
+  },
+  "credentials" : {
+    "credentialsId" : "J1iktt070iBCkkDRq5m3",
+    "credentialsType" : "ACCESS_TOKEN",
+    "credentialsValue" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe3649c0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10389
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe3649c0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10390
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "active",
+      "lastUpdateTs" : 1773044697836,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityAlarmTime",
+      "lastUpdateTs" : 1773044697806,
+      "longValue" : 1773044697803,
+      "strValue" : null
+    } ],
+    "SHARED_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ ]
+}

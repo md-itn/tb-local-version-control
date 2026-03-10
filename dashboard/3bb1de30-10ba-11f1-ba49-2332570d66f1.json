@@ -1,0 +1,2764 @@
+{
+  "entityType" : "DASHBOARD",
+  "entity" : {
+    "title" : "Willkommen",
+    "image" : null,
+    "mobileHide" : false,
+    "mobileOrder" : null,
+    "configuration" : {
+      "description" : "Ein Dashboard, um Sie zu begrüßen",
+      "widgets" : {
+        "0d24d1af-65c6-551a-3434-226a947212e2" : {
+          "typeFullFqn" : "system.cards.markdown_card",
+          "type" : "latest",
+          "sizeX" : 5,
+          "sizeY" : 3.5,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "name" : "",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ {
+                "name" : "tenant_name",
+                "type" : "attribute",
+                "label" : "tenant_name",
+                "color" : "#4caf50",
+                "settings" : { },
+                "_hash" : 0.7368541989780097
+              } ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1708335397468,
+                  "endTimeMs" : 1708421797468
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#FFFFFF00",
+            "color" : "rgba(255, 255, 255, 0.87)",
+            "padding" : "0px",
+            "settings" : {
+              "useMarkdownTextFunction" : false,
+              "markdownTextPattern" : "## <span style=\"color: #324C82;\">${tenant_name}</span>\r\n## <span style=\"color: #324C82;\">bei </span><span style=\"color: #CC0605;\">it</span><span style=\"color: #646B63;\">-novum</span>\r\n",
+              "markdownTextFunction" : "return '# Some title\\n - Entity name: ' + data[0]['entityName'];",
+              "applyDefaultMarkdownStyle" : true,
+              "markdownCss" : "h1, h2 {\r\n    color: white;\r\n    font-size: 2.5vw;\r\n     margin-bottom: 2px;\r\n     padding: 0px;\r\n     text-align: right;\r\n}\r\nh3 {\r\n    color: white;\r\n    font-size: 1vw;\r\n     margin-bottom: 2px;\r\n     padding: 0px;\r\n}\r\n\r\nul {\r\n    color: white; /* Textfarbe für alle Aufzählungen */\r\n    list-style-type: none; /* Entfernt die standardmäßige Aufzählungsmarkierung (z.B., Punkte) */\r\n}"
+            },
+            "title" : "Markdown/HTML Card",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "enableDataExport" : false,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : ""
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "0d24d1af-65c6-551a-3434-226a947212e2"
+        },
+        "0795bb2b-b547-c2c9-536a-c0389d0a0ab7" : {
+          "typeFullFqn" : "system.cards.html_card",
+          "type" : "static",
+          "sizeX" : 7.5,
+          "sizeY" : 3,
+          "config" : {
+            "datasources" : [ {
+              "type" : "static",
+              "name" : "function",
+              "dataKeys" : [ {
+                "name" : "f(x)",
+                "type" : "function",
+                "label" : "Random",
+                "color" : "#2196f3",
+                "settings" : { },
+                "_hash" : 0.15479322438769105,
+                "funcBody" : "var value = prevValue + Math.random() * 100 - 50;\nvar multiplier = Math.pow(10, 2 || 0);\nvar value = Math.round(value * multiplier) / multiplier;\nif (value < -1000) {\n\tvalue = -1000;\n} else if (value > 1000) {\n\tvalue = 1000;\n}\nreturn value;"
+              } ]
+            } ],
+            "timewindow" : {
+              "realtime" : {
+                "timewindowMs" : 60000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#71707000",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "8px",
+            "settings" : {
+              "cardHtml" : "<div class='card'>\n    <div class='content' >\n        \n            <img src=\"/api/images/public/UXXpCVaihtckrP9b09BF1CkG0PLdzFKN\">\n        \n        \n    </div>\n</div>",
+              "cardCss" : ".card {\r\n    font-weight: bold;\r\n    font-size: 32px;\r\n    color: #999;\r\n    width: 100%;\r\n    height: 100%;\r\n    position: relative;\r\n    margin: 0px;\r\n}\r\n\r\n.card .content {\r\n    display: flex; /* Flexbox aktivieren */\r\n    justify-content: center; /* Horizontal zentrieren */\r\n    align-items: center; /* Vertikal zentrieren */\r\n    width: 100%;\r\n    height: 100%;\r\n    position: absolute;\r\n}\r\n\r\n.card img {\r\n    width: 17vw; /* Bildbreite bleibt gleich */\r\n}\r\n"
+            },
+            "title" : "HTML Card",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "enableDataExport" : false,
+            "widgetStyle" : { },
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : ""
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "0795bb2b-b547-c2c9-536a-c0389d0a0ab7"
+        },
+        "4033d97c-ac53-4945-b641-c1d44c2158da" : {
+          "typeFullFqn" : "system.cards.markdown_card",
+          "type" : "latest",
+          "sizeX" : 5,
+          "sizeY" : 3.5,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "name" : "",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ {
+                "name" : "title",
+                "type" : "entityField",
+                "label" : "Title",
+                "color" : "#2196f3",
+                "settings" : { },
+                "_hash" : 0.33406771025885207
+              }, {
+                "name" : "Paketdetails",
+                "type" : "attribute",
+                "label" : "Paketdetails",
+                "color" : "#4caf50",
+                "settings" : { },
+                "_hash" : 0.6301423601304939
+              }, {
+                "name" : "Paketgröße",
+                "type" : "attribute",
+                "label" : "Paketgröße",
+                "color" : "#f44336",
+                "settings" : { },
+                "_hash" : 0.3573801799763374
+              }, {
+                "name" : "Ansprechpartner",
+                "type" : "attribute",
+                "label" : "Ansprechpartner",
+                "color" : "#ffc107",
+                "settings" : { },
+                "_hash" : 0.4798902008133539
+              } ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1708335397468,
+                  "endTimeMs" : 1708421797468
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#646B6300",
+            "color" : "rgba(5, 5, 5, 0.87)",
+            "padding" : "",
+            "settings" : {
+              "useMarkdownTextFunction" : true,
+              "markdownTextPattern" : "# Details zu Ihrem gebuchten Paket ${Paketgröße}\n \n -  **test**",
+              "markdownTextFunction" : "//details\nvar detailsJSON = JSON.parse(data[0][\"Paketdetails\"]);\nvar vertragslaufzeit = detailsJSON[\"paketdetails\"][\"vertragslaufzeit\"];\n\nvar paketsize = data[0][\"Paketgröße\"];\nvar marginValue = \"4vw\";\n\nreturn `<div class=\"outer-container\" style=\"overflow:hidden;\">\n  <div class=\"inner-container\" style=\"margin-top:1vw;\" >\n  <table style=\"margin-top: 0px\">\n    <tr>\n        <td class=\"bullet\">Gebuchtes Paket:</td>\n        <td>&nbsp;&nbsp;${paketsize}</td>\n      </tr>\n      <tr>\n        <td class=\"bullet\">Vertragslaufzeit bis:&nbsp;&nbsp;</td>\n        <td>&nbsp;&nbsp;${vertragslaufzeit}</td>\n      </tr>\n      <tr>\n        <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href=\"https://iotnova.it-novum.com/shop/\" target=\"_blank\";>weitere Paketoptionen →</a> </td>\n      </tr>\n      </table>\n  \n  </div>\n  \n</div>`;\n",
+              "applyDefaultMarkdownStyle" : true,
+              "markdownCss" : ".inner-container table {\r\n    margin-top: 12vw;\r\n    padding: 0px;\r\n}\r\n\r\n.outer-container .inner-container li {\r\n    color: #646B63;\r\n    font-size: 0.75vw; \r\n    margin-bottom: 0.2vw;\r\n    margin-left: 1vw;\r\n}\r\n.outer-container .inner-container td {\r\n    color: #646B63;\r\n    font-size: 0.75vw; \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0.2vw; \r\n    margin-left: 0.04vw;\r\n}\r\n\r\n.outer-container .inner-container tr {\r\n    color: #646B63;\r\n    font-size: 0.75vw;\r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0.2vw; \r\n}\r\n\r\n.bullet::before {\r\n    content: \"•\"; \r\n    font-size: 1.2vw;\r\n    line-height: 1.2vw;\r\n    color: #646B63; \r\n    display: inline-block;\r\n    margin-right: 0.6vw; \r\n}\r\n\r\n.inner-container a {\r\n    font-size: 0.75vw;\r\n    color: #214D7A;\r\n    text-decoration: none;\r\n}\r\n\r\n.inner-container a:hover {\r\n    text-decoration: underline;\r\n}"
+            },
+            "title" : "Markdown/HTML Card",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "enableDataExport" : false,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "margin" : "",
+            "borderRadius" : ""
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "4033d97c-ac53-4945-b641-c1d44c2158da"
+        },
+        "a8385aa0-6db4-4594-83bb-9e70aa482c3a" : {
+          "typeFullFqn" : "system.cards.markdown_card",
+          "type" : "latest",
+          "sizeX" : 5,
+          "sizeY" : 3.5,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "name" : "",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ {
+                "name" : "title",
+                "type" : "entityField",
+                "label" : "Title",
+                "color" : "#2196f3",
+                "settings" : { },
+                "_hash" : 0.33406771025885207
+              }, {
+                "name" : "Paketdetails",
+                "type" : "attribute",
+                "label" : "Paketdetails",
+                "color" : "#4caf50",
+                "settings" : { },
+                "_hash" : 0.6301423601304939
+              }, {
+                "name" : "Paketgröße",
+                "type" : "attribute",
+                "label" : "Paketgröße",
+                "color" : "#f44336",
+                "settings" : { },
+                "_hash" : 0.3573801799763374
+              }, {
+                "name" : "Ansprechpartner",
+                "type" : "attribute",
+                "label" : "Ansprechpartner",
+                "color" : "#ffc107",
+                "settings" : { },
+                "_hash" : 0.4798902008133539
+              } ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1708335397468,
+                  "endTimeMs" : 1708421797468
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#646B6300",
+            "color" : "rgba(5, 5, 5, 0.87)",
+            "padding" : "",
+            "settings" : {
+              "useMarkdownTextFunction" : true,
+              "markdownTextPattern" : "# Details zu Ihrem gebuchten Paket ${Paketgröße}\n \n -  **test**",
+              "markdownTextFunction" : "//asnprechpartner\nvar partnerJSON = JSON.parse(data[0][\"Ansprechpartner\"]);\n// console.log(\"test\", partnerJSON)\nvar thema1 = partnerJSON[\"ansprechpartner\"][\"thema1\"][\"thema\"];\nvar thema1PartnerName = partnerJSON[\"ansprechpartner\"][\"thema1\"][\"partner\"];\nvar thema1PartnerMail = partnerJSON[\"ansprechpartner\"][\"thema1\"][\"email\"];\n//architekturPartnerMail = ' ' + String(architekturPartnerMail) + ' ';\n// Überprüfen, ob der Schlüssel \"thema2\" vorhanden ist\nif (partnerJSON.ansprechpartner.hasOwnProperty('thema2')) {\n    var thema2 = partnerJSON[\"ansprechpartner\"][\"thema2\"][\"thema\"];\n    var thema2PartnerName = partnerJSON[\"ansprechpartner\"][\"thema2\"][\"partner\"];\n    var thema2PartnerMail = partnerJSON[\"ansprechpartner\"][\"thema2\"][\"email\"];\n    \n    return `<div class=\"outer-container\" style=\"overflow:hidden;\">\n      <div class=\"inner-container\" style=\"margin-top:1vw;\" >\n        <h2> Bei Anliegen rund um das Thema ${thema1}</h2>\n        <li> ${thema1PartnerName}</li>\n        <li> E-Mail: ${thema1PartnerMail}</li>\n        <h2> Bei Anliegen zu Themen im Bereich ${thema2} </h2>\n        <li> ${thema2PartnerName} </li>\n        <li> E-Mail: ${thema2PartnerMail}</li>\n        <br>\n        <h2> Unser genereller Support:</h2>\n        <li> E-Mail: support@iot-nova.com</li>\n      </div>\n    </div>`;\n} else {\n    return `<div class=\"outer-container\" style=\"overflow:hidden;\">\n  <div class=\"inner-container\" style=\"margin-top:1vw;\" >\n    <h2> Bei Anliegen zu Ihrem Projekt hilft Ihnen gerne ${thema1PartnerName} weiter!</h2>\n    <li> E-Mail: ${thema1PartnerMail}</li>\n    <br>\n    <h2> Unser genereller Support:</h2>\n    <li> E-Mail: support@iot-nova.com</li>\n  </div>\n</div>`;\n\n}\n\n\n\n\n",
+              "applyDefaultMarkdownStyle" : true,
+              "markdownCss" : "\r\nh1{\r\n    color: #646B63;\r\n    font-size: 18px;  /* 1vw*/\r\n    /*line-height: 1vw;*/\r\n    margin-bottom: 1.2vw;\r\n    padding: 0px;\r\n}\r\n\r\nh2{\r\n    color: #646B63;\r\n    font-size: 16px; /* 0.9vw*/\r\n    /*line-height: 0.9vw;*/\r\n    margin-bottom: 0.5vw;\r\n    margin-top: 1vw;\r\n    padding: 0px;\r\n}\r\n\r\n\r\n\r\n\r\n.outer-container .inner-container li {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0vw;\r\n    margin-top: 0px;\r\n    margin-left: 1vw;\r\n    padding: 0px;\r\n}\r\n\r\n\r\n.bullet::before {\r\n    content: \"•\"; \r\n    font-size: 1.2vw;\r\n    line-height: 1.2vw;\r\n    color: #646B63; \r\n    display: inline-block;\r\n    margin-right: 0.6vw; \r\n}"
+            },
+            "title" : "Markdown/HTML Card",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "enableDataExport" : false,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "margin" : "",
+            "borderRadius" : ""
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "a8385aa0-6db4-4594-83bb-9e70aa482c3a"
+        },
+        "c69b7629-0534-4ed2-448c-5ef65c3c439c" : {
+          "typeFullFqn" : "system.cards.markdown_card",
+          "type" : "latest",
+          "sizeX" : 5,
+          "sizeY" : 3.5,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "name" : "",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ {
+                "name" : "title",
+                "type" : "entityField",
+                "label" : "Title",
+                "color" : "#2196f3",
+                "settings" : { },
+                "_hash" : 0.33406771025885207
+              }, {
+                "name" : "Paketdetails",
+                "type" : "attribute",
+                "label" : "Paketdetails",
+                "color" : "#4caf50",
+                "settings" : { },
+                "_hash" : 0.6301423601304939
+              }, {
+                "name" : "Paketgröße",
+                "type" : "attribute",
+                "label" : "Paketgröße",
+                "color" : "#f44336",
+                "settings" : { },
+                "_hash" : 0.3573801799763374
+              }, {
+                "name" : "Ansprechpartner",
+                "type" : "attribute",
+                "label" : "Ansprechpartner",
+                "color" : "#ffc107",
+                "settings" : { },
+                "_hash" : 0.4798902008133539
+              }, {
+                "name" : "neuigkeiten",
+                "type" : "attribute",
+                "label" : "neuigkeiten",
+                "color" : "#607d8b",
+                "settings" : { },
+                "_hash" : 0.8263304674895828
+              } ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1708335397468,
+                  "endTimeMs" : 1708421797468
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#646B6300",
+            "color" : "rgba(5, 5, 5, 0.87)",
+            "padding" : "",
+            "settings" : {
+              "useMarkdownTextFunction" : true,
+              "markdownTextPattern" : "# Details zu Ihrem gebuchten Paket ${Paketgröße}\n \n -  **test**",
+              "markdownTextFunction" : "return `<div style=\"height: 100%; width: 100%; display: flex; justify-content: center; align-items: center; overflow: hidden;\">\n    <iframe src=\"https://news.iot-nova.cloud/dashboard/6f02da20-fb87-11f0-8546-0b4f45cd2470?publicId=681b1f10-fb87-11f0-8546-0b4f45cd2470\" \n        style=\"height: 100%; width: 100%; border: none; border-radius:30px\" \n        allowfullscreen>\n    </iframe>\n</div>`;\n",
+              "applyDefaultMarkdownStyle" : true,
+              "markdownCss" : "/*.inner-container td,li {*/\r\n/*    color: #646B63; */\r\n/*}*/\r\n.inner-container table {\r\n    margin-top: 12vw;\r\n    padding: 0px;\r\n    \r\n}\r\n\r\n.outer-container .inner-container li {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0.2vw;\r\n    margin-left: 1vw;\r\n}\r\n.outer-container .inner-container td {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0.2vw; \r\n    margin-left: 0.04vw;\r\n}\r\n\r\n.outer-container .inner-container tr {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0.2vw; \r\n}\r\n\r\n.bullet::before {\r\n    content: \"•\"; \r\n    font-size: 1.2vw;\r\n    line-height: 1.2vw;\r\n    color: #646B63; \r\n    display: inline-block;\r\n    margin-right: 0.6vw; \r\n}"
+            },
+            "title" : "Markdown/HTML Card",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "enableDataExport" : false,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "margin" : "",
+            "borderRadius" : ""
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "c69b7629-0534-4ed2-448c-5ef65c3c439c"
+        },
+        "a06ed6e1-7c97-a47a-3b15-24844b655805" : {
+          "typeFullFqn" : "system.action_button",
+          "type" : "latest",
+          "sizeX" : 3,
+          "sizeY" : 1,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1734421946072,
+                  "endTimeMs" : 1734508346072
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#FFFFFF01",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "0px",
+            "settings" : {
+              "activatedState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "disabledState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "appearance" : {
+                "type" : "outlined",
+                "showLabel" : true,
+                "label" : "Ansprechpartner für Ihr Projekt",
+                "showIcon" : false,
+                "icon" : "mdi:newspaper-variant-multiple",
+                "iconSize" : 24,
+                "iconSizeUnit" : "px",
+                "mainColor" : "#FFFFFF",
+                "backgroundColor" : "#898989",
+                "autoScale" : true,
+                "customStyle" : {
+                  "enabled" : null,
+                  "hovered" : {
+                    "overrideMainColor" : true,
+                    "mainColor" : "#6F6F6F",
+                    "overrideBackgroundColor" : true,
+                    "backgroundColor" : "#FFFFFF"
+                  },
+                  "pressed" : null,
+                  "activated" : null,
+                  "disabled" : null
+                }
+              }
+            },
+            "title" : "Action button",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "enableDataExport" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "borderRadius" : "8px",
+            "configMode" : "advanced",
+            "actions" : {
+              "click" : [ {
+                "name" : "onClick",
+                "icon" : "more_horiz",
+                "useShowWidgetActionFunction" : null,
+                "showWidgetActionFunction" : "return true;",
+                "type" : "openDashboardState",
+                "targetDashboardStateId" : "service",
+                "setEntityId" : true,
+                "stateEntityParamName" : null,
+                "openRightLayout" : false,
+                "dialogTitle" : "",
+                "dialogHideDashboardToolbar" : true,
+                "dialogWidth" : 60,
+                "dialogHeight" : 60,
+                "openInSeparateDialog" : true,
+                "openInPopover" : false,
+                "id" : "647ef769-ef36-92dc-3802-c2369382c7e8"
+              } ]
+            }
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "a06ed6e1-7c97-a47a-3b15-24844b655805"
+        },
+        "e2c22c3a-e8d2-a932-53ff-8c24f6c61c16" : {
+          "typeFullFqn" : "system.action_button",
+          "type" : "latest",
+          "sizeX" : 3,
+          "sizeY" : 1,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1734421946072,
+                  "endTimeMs" : 1734508346072
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#FFFFFF01",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "0px",
+            "settings" : {
+              "activatedState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "disabledState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "appearance" : {
+                "type" : "outlined",
+                "showLabel" : true,
+                "label" : "Paket Details / Nutzung",
+                "showIcon" : false,
+                "icon" : "mdi:newspaper-variant-multiple",
+                "iconSize" : 24,
+                "iconSizeUnit" : "px",
+                "mainColor" : "#FFFFFF",
+                "backgroundColor" : "#898989",
+                "autoScale" : true,
+                "customStyle" : {
+                  "enabled" : null,
+                  "hovered" : {
+                    "overrideMainColor" : true,
+                    "mainColor" : "#6F6F6F",
+                    "overrideBackgroundColor" : true,
+                    "backgroundColor" : "#FFFFFF"
+                  },
+                  "pressed" : null,
+                  "activated" : null,
+                  "disabled" : null
+                }
+              }
+            },
+            "title" : "Action button",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "enableDataExport" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "borderRadius" : "8px",
+            "configMode" : "advanced",
+            "actions" : {
+              "click" : [ {
+                "name" : "onClick",
+                "icon" : "more_horiz",
+                "useShowWidgetActionFunction" : null,
+                "showWidgetActionFunction" : "return true;",
+                "type" : "openDashboardState",
+                "targetDashboardStateId" : "package_details",
+                "setEntityId" : true,
+                "stateEntityParamName" : null,
+                "openRightLayout" : false,
+                "dialogTitle" : "",
+                "dialogHideDashboardToolbar" : true,
+                "dialogWidth" : 60,
+                "dialogHeight" : 70,
+                "openInSeparateDialog" : true,
+                "openInPopover" : false,
+                "id" : "647ef769-ef36-92dc-3802-c2369382c7e8"
+              } ]
+            }
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "e2c22c3a-e8d2-a932-53ff-8c24f6c61c16"
+        },
+        "b0a3ef4a-ec88-d5c2-b9a9-4e154b71111d" : {
+          "typeFullFqn" : "system.home_page_widgets.usage_info",
+          "type" : "static",
+          "sizeX" : 7.5,
+          "sizeY" : 6.5,
+          "config" : {
+            "showTitle" : false,
+            "backgroundColor" : "rgb(255, 255, 255)",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "8px",
+            "settings" : { },
+            "title" : "Usage info",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "widgetStyle" : { },
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "showLegend" : false,
+            "datasources" : [ ],
+            "enableDataExport" : true
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "b0a3ef4a-ec88-d5c2-b9a9-4e154b71111d"
+        },
+        "19b23865-7212-fcdd-4f91-ebe5166ce831" : {
+          "typeFullFqn" : "system.action_button",
+          "type" : "latest",
+          "sizeX" : 3,
+          "sizeY" : 1,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1734421946072,
+                  "endTimeMs" : 1734508346072
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#FFFFFF01",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "0px",
+            "settings" : {
+              "activatedState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "disabledState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "appearance" : {
+                "type" : "outlined",
+                "showLabel" : true,
+                "label" : "Ticket erstellen",
+                "showIcon" : true,
+                "icon" : "forward_to_inbox",
+                "iconSize" : 24,
+                "iconSizeUnit" : "px",
+                "mainColor" : "#FFFFFF",
+                "backgroundColor" : "#A38282",
+                "autoScale" : true,
+                "customStyle" : {
+                  "enabled" : null,
+                  "hovered" : {
+                    "overrideMainColor" : true,
+                    "mainColor" : "#6F6F6F",
+                    "overrideBackgroundColor" : true,
+                    "backgroundColor" : "#FFFFFF"
+                  },
+                  "pressed" : null,
+                  "activated" : null,
+                  "disabled" : null
+                }
+              }
+            },
+            "title" : "Action button",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "enableDataExport" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "borderRadius" : "8px",
+            "configMode" : "advanced",
+            "actions" : {
+              "click" : [ {
+                "name" : "onClick",
+                "icon" : "more_horiz",
+                "useShowWidgetActionFunction" : null,
+                "showWidgetActionFunction" : "return true;",
+                "type" : "openDashboardState",
+                "targetDashboardStateId" : "issue_form",
+                "setEntityId" : true,
+                "stateEntityParamName" : null,
+                "openRightLayout" : false,
+                "popoverPreferredPlacement" : "left",
+                "popoverHideOnClickOutside" : true,
+                "popoverHideDashboardToolbar" : true,
+                "popoverWidth" : "50vw",
+                "popoverHeight" : "80vh",
+                "popoverStyle" : {
+                  "background-color" : "#1E1F22"
+                },
+                "openInSeparateDialog" : false,
+                "openInPopover" : true,
+                "id" : "647ef769-ef36-92dc-3802-c2369382c7e8"
+              } ]
+            }
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "19b23865-7212-fcdd-4f91-ebe5166ce831"
+        },
+        "c7f80a69-cc59-46e1-c31f-612afe1e2f1a" : {
+          "typeFullFqn" : "system.cards.markdown_card",
+          "type" : "latest",
+          "sizeX" : 5,
+          "sizeY" : 3.5,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "name" : "",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ {
+                "name" : "title",
+                "type" : "entityField",
+                "label" : "Title",
+                "color" : "#2196f3",
+                "settings" : { },
+                "_hash" : 0.33406771025885207
+              }, {
+                "name" : "Paketdetails",
+                "type" : "attribute",
+                "label" : "Paketdetails",
+                "color" : "#4caf50",
+                "settings" : { },
+                "_hash" : 0.6301423601304939
+              }, {
+                "name" : "Paketgröße",
+                "type" : "attribute",
+                "label" : "Paketgröße",
+                "color" : "#f44336",
+                "settings" : { },
+                "_hash" : 0.3573801799763374
+              }, {
+                "name" : "Ansprechpartner",
+                "type" : "attribute",
+                "label" : "Ansprechpartner",
+                "color" : "#ffc107",
+                "settings" : { },
+                "_hash" : 0.4798902008133539
+              } ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1708335397468,
+                  "endTimeMs" : 1708421797468
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#646B6300",
+            "color" : "rgba(5, 5, 5, 0.87)",
+            "padding" : "",
+            "settings" : {
+              "useMarkdownTextFunction" : true,
+              "markdownTextPattern" : "# Details zu Ihrem gebuchten Paket ${Paketgröße}\n \n -  **test**",
+              "markdownTextFunction" : "// var link = \"https://it-novum.youtrack.cloud/form/31e7bcd2-f081-4b95-b5b1-52cbe45b4a7c\";\nreturn `<div style=\"height: 100%; width: 100%; display: flex; justify-content: center; align-items: center; overflow: hidden;\">\n    <iframe src=\"https://it-novum.youtrack.cloud/form/31e7bcd2-f081-4b95-b5b1-52cbe45b4a7c \"\n        style=\"height: 100%; width: 100%; border: none;\" \n        allowfullscreen>\n    </iframe>\n</div>`;\n\n",
+              "applyDefaultMarkdownStyle" : true,
+              "markdownCss" : "\r\nh1{\r\n    color: #646B63;\r\n    font-size: 18px;  /* 1vw*/\r\n    /*line-height: 1vw;*/\r\n    margin-bottom: 1.2vw;\r\n    padding: 0px;\r\n}\r\n\r\nh2{\r\n    color: #646B63;\r\n    font-size: 16px; /* 0.9vw*/\r\n    /*line-height: 0.9vw;*/\r\n    margin-bottom: 0.5vw;\r\n    margin-top: 1vw;\r\n    padding: 0px;\r\n}\r\n\r\n\r\n\r\n\r\n.outer-container .inner-container li {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0vw;\r\n    margin-top: 0px;\r\n    margin-left: 1vw;\r\n    padding: 0px;\r\n}\r\n\r\n\r\n.bullet::before {\r\n    content: \"•\"; \r\n    font-size: 1.2vw;\r\n    line-height: 1.2vw;\r\n    color: #646B63; \r\n    display: inline-block;\r\n    margin-right: 0.6vw; \r\n}"
+            },
+            "title" : "Markdown/HTML Card",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "enableDataExport" : false,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "margin" : "",
+            "borderRadius" : ""
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "c7f80a69-cc59-46e1-c31f-612afe1e2f1a"
+        },
+        "5c52821f-0255-afc8-b349-72adb53969b6" : {
+          "typeFullFqn" : "system.cards.markdown_card",
+          "type" : "latest",
+          "sizeX" : 5,
+          "sizeY" : 3.5,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "name" : "",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ {
+                "name" : "mqtt_app_user",
+                "type" : "attribute",
+                "label" : "mqtt_app_user",
+                "color" : "#4caf50",
+                "settings" : { },
+                "_hash" : 0.21103019635913767
+              }, {
+                "name" : "mqtt_app_password",
+                "type" : "attribute",
+                "label" : "mqtt_app_password",
+                "color" : "#f44336",
+                "settings" : { },
+                "_hash" : 0.3662461675897548
+              } ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1708335397468,
+                  "endTimeMs" : 1708421797468
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#646B6300",
+            "color" : "rgba(5, 5, 5, 0.87)",
+            "padding" : "",
+            "settings" : {
+              "useMarkdownTextFunction" : true,
+              "markdownTextPattern" : "# Details zu Ihrem gebuchten Paket ${Paketgröße}\n \n -  **test**",
+              "markdownTextFunction" : "    return `<div class=\"outer-container\" style=\"overflow:hidden;\">\n      <div class=\"inner-container\" style=\"margin-top:1vw;\" >\n        <h2> Credentials für Ihre MQTT Integration(en)</h2>\n        <li> Nutzername: ${data[0][\"mqtt_app_user\"]}</li>\n        <li> Passwort: ${data[0][\"mqtt_app_password\"]}</li>\n        <br>\n        Neben einer Beispiel Integration, welche Testdaten empfängt und in einem zugehörigen Dashboard anzeigt, wurde bereits auch <b>eine Integration mit Ihren Zugangsdaten angelegt</b>. <br> Unter dem dort <b>gegebenen Topic</b> können Sie Ihre <b>eigene Struktur</b> aufbauen.\n      </div>\n    </div>`;\n\n\n\n\n\n\n",
+              "applyDefaultMarkdownStyle" : true,
+              "markdownCss" : "\r\nh1{\r\n    color: #646B63;\r\n    font-size: 18px;  /* 1vw*/\r\n    /*line-height: 1vw;*/\r\n    margin-bottom: 1.2vw;\r\n    padding: 0px;\r\n}\r\n\r\nh2{\r\n    color: #646B63;\r\n    font-size: 16px; /* 0.9vw*/\r\n    /*line-height: 0.9vw;*/\r\n    margin-bottom: 0.5vw;\r\n    margin-top: 1vw;\r\n    padding: 0px;\r\n}\r\n\r\n\r\n\r\n\r\n.outer-container .inner-container li {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0vw;\r\n    margin-top: 0px;\r\n    margin-left: 1vw;\r\n    padding: 0px;\r\n}\r\n\r\n\r\n.bullet::before {\r\n    content: \"•\"; \r\n    font-size: 1.2vw;\r\n    line-height: 1.2vw;\r\n    color: #646B63; \r\n    display: inline-block;\r\n    margin-right: 0.6vw; \r\n}"
+            },
+            "title" : "Markdown/HTML Card",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "enableDataExport" : false,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "margin" : "",
+            "borderRadius" : ""
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "5c52821f-0255-afc8-b349-72adb53969b6"
+        },
+        "298fcea4-b0b1-f232-a618-3211e801f38e" : {
+          "typeFullFqn" : "system.action_button",
+          "type" : "latest",
+          "sizeX" : 3,
+          "sizeY" : 1,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1734421946072,
+                  "endTimeMs" : 1734508346072
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#FFFFFF01",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "0px",
+            "settings" : {
+              "activatedState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "disabledState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "appearance" : {
+                "type" : "outlined",
+                "showLabel" : true,
+                "label" : "MQTT Anbindung",
+                "showIcon" : false,
+                "icon" : "mdi:newspaper-variant-multiple",
+                "iconSize" : 24,
+                "iconSizeUnit" : "px",
+                "mainColor" : "#FFFFFF",
+                "backgroundColor" : "#898989",
+                "autoScale" : true,
+                "customStyle" : {
+                  "enabled" : null,
+                  "hovered" : {
+                    "overrideMainColor" : true,
+                    "mainColor" : "#6F6F6F",
+                    "overrideBackgroundColor" : true,
+                    "backgroundColor" : "#FFFFFF"
+                  },
+                  "pressed" : null,
+                  "activated" : null,
+                  "disabled" : null
+                }
+              }
+            },
+            "title" : "Action button",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "enableDataExport" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "borderRadius" : "8px",
+            "configMode" : "advanced",
+            "actions" : {
+              "click" : [ {
+                "name" : "onClick",
+                "icon" : "more_horiz",
+                "useShowWidgetActionFunction" : null,
+                "showWidgetActionFunction" : "return true;",
+                "type" : "openDashboardState",
+                "targetDashboardStateId" : "personal_credentials",
+                "setEntityId" : true,
+                "stateEntityParamName" : null,
+                "openRightLayout" : false,
+                "dialogTitle" : "",
+                "dialogHideDashboardToolbar" : true,
+                "dialogWidth" : 60,
+                "dialogHeight" : 60,
+                "openInSeparateDialog" : true,
+                "openInPopover" : false,
+                "id" : "647ef769-ef36-92dc-3802-c2369382c7e8"
+              } ]
+            }
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "298fcea4-b0b1-f232-a618-3211e801f38e"
+        },
+        "f89047c4-d16f-b62a-9d8d-9eb87e5007b2" : {
+          "typeFullFqn" : "system.mobile_app_qr_code",
+          "type" : "static",
+          "sizeX" : 7.5,
+          "sizeY" : 4,
+          "config" : {
+            "showTitle" : false,
+            "backgroundColor" : "rgba(255, 255, 255, 0)",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "0px",
+            "settings" : {
+              "useSystemSettings" : false,
+              "qrCodeConfig" : {
+                "badgeEnabled" : true,
+                "badgePosition" : "LEFT",
+                "qrCodeLabelEnabled" : true,
+                "qrCodeLabel" : "Scannen für den Download oder Login der App"
+              },
+              "background" : {
+                "type" : "color",
+                "imageUrl" : null,
+                "color" : "#FFFFFF00",
+                "overlay" : {
+                  "enabled" : false,
+                  "color" : "rgba(255,255,255,0.72)",
+                  "blur" : 3
+                }
+              },
+              "padding" : "12px"
+            },
+            "title" : "Download mobile app",
+            "dropShadow" : false,
+            "showTitleIcon" : false,
+            "titleTooltip" : "",
+            "enableFullscreen" : false,
+            "margin" : "0px",
+            "borderRadius" : "0px",
+            "widgetStyle" : { },
+            "widgetCss" : "",
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "configMode" : "advanced",
+            "titleFont" : {
+              "size" : 16,
+              "sizeUnit" : "px",
+              "family" : "Roboto",
+              "weight" : "500",
+              "style" : "normal",
+              "lineHeight" : "1.5"
+            },
+            "titleColor" : "#000000",
+            "iconSize" : "26px",
+            "titleIcon" : "qr_code",
+            "iconColor" : "#000000",
+            "actions" : { },
+            "enableDataExport" : false,
+            "datasources" : [ ]
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "f89047c4-d16f-b62a-9d8d-9eb87e5007b2"
+        },
+        "3f127de6-44bb-bc6c-a761-9d647355e996" : {
+          "typeFullFqn" : "system.action_button",
+          "type" : "latest",
+          "sizeX" : 3,
+          "sizeY" : 1,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1734421946072,
+                  "endTimeMs" : 1734508346072
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#FFFFFF01",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "0px",
+            "settings" : {
+              "activatedState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "getAlarmStatus" : {
+                  "severityList" : null,
+                  "typeList" : null
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "disabledState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "getAlarmStatus" : {
+                  "severityList" : null,
+                  "typeList" : null
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "appearance" : {
+                "type" : "outlined",
+                "showLabel" : true,
+                "label" : "Tutorial zum Einstieg",
+                "showIcon" : false,
+                "icon" : "mdi:newspaper-variant-multiple",
+                "iconSize" : 24,
+                "iconSizeUnit" : "px",
+                "mainColor" : "#898989",
+                "backgroundColor" : "#FFFFFF",
+                "autoScale" : true,
+                "customStyle" : {
+                  "enabled" : null,
+                  "hovered" : {
+                    "overrideMainColor" : true,
+                    "mainColor" : "#6F6F6F",
+                    "overrideBackgroundColor" : true,
+                    "backgroundColor" : "#FFFFFF"
+                  },
+                  "pressed" : null,
+                  "activated" : null,
+                  "disabled" : null
+                }
+              }
+            },
+            "title" : "Action button",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "enableDataExport" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "borderRadius" : "8px",
+            "configMode" : "advanced",
+            "actions" : {
+              "click" : [ {
+                "name" : "onClick",
+                "icon" : "more_horiz",
+                "useShowWidgetActionFunction" : null,
+                "showWidgetActionFunction" : "return true;",
+                "type" : "custom",
+                "customFunction" : "window.open(\"https://github.com/It-novum/iot-nova/wiki/Getting-Started-mit-IoTnova\",'_blank');\r\n\r\n",
+                "openInSeparateDialog" : false,
+                "openInPopover" : false,
+                "id" : "647ef769-ef36-92dc-3802-c2369382c7e8"
+              } ]
+            }
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "3f127de6-44bb-bc6c-a761-9d647355e996"
+        },
+        "af2b5fdc-a332-d4b9-f6d0-db1e65e00928" : {
+          "typeFullFqn" : "system.cards.markdown_card",
+          "type" : "latest",
+          "sizeX" : 5,
+          "sizeY" : 3.5,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "name" : "",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ {
+                "name" : "title",
+                "type" : "entityField",
+                "label" : "Title",
+                "color" : "#2196f3",
+                "settings" : { },
+                "_hash" : 0.33406771025885207
+              }, {
+                "name" : "Paketdetails",
+                "type" : "attribute",
+                "label" : "Paketdetails",
+                "color" : "#4caf50",
+                "settings" : { },
+                "_hash" : 0.6301423601304939
+              }, {
+                "name" : "Paketgröße",
+                "type" : "attribute",
+                "label" : "Paketgröße",
+                "color" : "#f44336",
+                "settings" : { },
+                "_hash" : 0.3573801799763374
+              }, {
+                "name" : "Ansprechpartner",
+                "type" : "attribute",
+                "label" : "Ansprechpartner",
+                "color" : "#ffc107",
+                "settings" : { },
+                "_hash" : 0.4798902008133539
+              }, {
+                "name" : "neuigkeiten",
+                "type" : "attribute",
+                "label" : "neuigkeiten",
+                "color" : "#607d8b",
+                "settings" : { },
+                "_hash" : 0.8263304674895828
+              } ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1708335397468,
+                  "endTimeMs" : 1708421797468
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#646B6300",
+            "color" : "rgba(5, 5, 5, 0.87)",
+            "padding" : "",
+            "settings" : {
+              "useMarkdownTextFunction" : true,
+              "markdownTextPattern" : "# Details zu Ihrem gebuchten Paket ${Paketgröße}\n \n -  **test**",
+              "markdownTextFunction" : "return `<div style=\"height: 100%; width: 100%; display: flex; justify-content: center; align-items: center; overflow: hidden;\">\n    <iframe src=\"https://github.com/thingsboard/thingsboard/issues\" \n        style=\"height: 100%; width: 100%; border: none;\" \n        allowfullscreen>\n    </iframe>\n</div>`;\n",
+              "applyDefaultMarkdownStyle" : true,
+              "markdownCss" : "/*.inner-container td,li {*/\r\n/*    color: #646B63; */\r\n/*}*/\r\n.inner-container table {\r\n    margin-top: 12vw;\r\n    padding: 0px;\r\n    \r\n}\r\n\r\n.outer-container .inner-container li {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0.2vw;\r\n    margin-left: 1vw;\r\n}\r\n.outer-container .inner-container td {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0.2vw; \r\n    margin-left: 0.04vw;\r\n}\r\n\r\n.outer-container .inner-container tr {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0.2vw; \r\n}\r\n\r\n.bullet::before {\r\n    content: \"•\"; \r\n    font-size: 1.2vw;\r\n    line-height: 1.2vw;\r\n    color: #646B63; \r\n    display: inline-block;\r\n    margin-right: 0.6vw; \r\n}"
+            },
+            "title" : "Markdown/HTML Card",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "enableDataExport" : false,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "margin" : "",
+            "borderRadius" : ""
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "af2b5fdc-a332-d4b9-f6d0-db1e65e00928"
+        },
+        "3b5c00c8-e831-ab71-7be0-9108a80b2c45" : {
+          "typeFullFqn" : "system.cards.markdown_card",
+          "type" : "latest",
+          "sizeX" : 5,
+          "sizeY" : 3.5,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "name" : "",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ {
+                "name" : "neuigkeiten",
+                "type" : "attribute",
+                "label" : "neuigkeiten",
+                "color" : "#2196f3",
+                "settings" : { },
+                "_hash" : 0.9618072864790572
+              } ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1708335397468,
+                  "endTimeMs" : 1708421797468
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#646B6300",
+            "color" : "rgba(5, 5, 5, 0.87)",
+            "padding" : "",
+            "settings" : {
+              "useMarkdownTextFunction" : true,
+              "markdownTextPattern" : "# Details zu Ihrem gebuchten Paket ${Paketgröße}\n \n -  **test**",
+              "markdownTextFunction" : "function parseGermanDate(dateStr) {\r\n    if (!dateStr || typeof dateStr !== \"string\") return null;\r\n\r\n    const monthMap = {\r\n        januar: 0,\r\n        februar: 1,\r\n        märz: 2,\r\n        maerz: 2,\r\n        april: 3,\r\n        mai: 4,\r\n        juni: 5,\r\n        juli: 6,\r\n        august: 7,\r\n        september: 8,\r\n        oktober: 9,\r\n        november: 10,\r\n        dezember: 11\r\n    };\r\n\r\n    const parts = dateStr\r\n        .trim()\r\n        .toLowerCase()\r\n        .replace(/,/g, \"\")\r\n        .split(/[\\s.]+/);\r\n\r\n    if (parts.length !== 3) return null;\r\n\r\n    let [day, month, year] = parts;\r\n\r\n    // Tag\r\n    day = parseInt(day, 10);\r\n    if (isNaN(day) || day < 1 || day > 31) return null;\r\n\r\n    // Monat\r\n    if (isNaN(month)) {\r\n        month = monthMap[month];\r\n        if (month === undefined) return null;\r\n    } else {\r\n        month = parseInt(month, 10) - 1;\r\n        if (month < 0 || month > 11) return null;\r\n    }\r\n\r\n    // Jahr (2- oder 4-stellig)\r\n    year = parseInt(year, 10);\r\n    if (isNaN(year)) return null;\r\n\r\n    if (year < 100) {\r\n        year += year >= 50 ? 1900 : 2000;\r\n    }\r\n\r\n    const date = new Date(year, month, day);\r\n\r\n    // Validierung (z. B. 31.02.)\r\n    if (\r\n        date.getFullYear() !== year ||\r\n        date.getMonth() !== month ||\r\n        date.getDate() !== day\r\n    ) {\r\n        return null;\r\n    }\r\n\r\n    return date;\r\n}\r\n\r\n\r\nvar newsData = JSON.parse(data[0][\"neuigkeiten\"]);\r\nvar entries = Object.entries(newsData);\r\n\r\n// 🔽 Absteigend sortieren (neu → alt)\r\nentries.sort((a, b) => parseGermanDate(b[0]) - parseGermanDate(a[0]));\r\n\r\nvar yesterday = new Date();\r\nyesterday.setHours(0, 0, 0, 0);\r\nyesterday.setDate(yesterday.getDate() - 1);\r\n\r\n\r\nvar htmlOutput = `<div class=\"outer-container\" style=\"padding: 1vw;\">`;\r\n\r\nlet separatorInserted = false;\r\nlet firstNews = true;\r\nlet previousWasFuture = null;\r\n\r\nfor (var [date, content] of entries) {\r\n\r\n    const entryDate = parseGermanDate(date);\r\n    const isFuture = entryDate > yesterday;\r\n\r\n    const title = content.Titel || \"\";\r\n    const text = content.Text || \"\";\r\n    const link = content.Link || \"\";\r\n\r\n    // Linie GENAU EINMAL: Übergang Zukunft → Vergangenheit\r\n    if (\r\n        previousWasFuture === true &&\r\n        isFuture === false &&\r\n        !separatorInserted\r\n    ) {\r\n        htmlOutput += `\r\n        <div class=\"future-news-separator\">\r\n            <hr>\r\n        </div>`;\r\n        separatorInserted = true;\r\n    } else if (firstNews != true) {\r\n        htmlOutput += `\r\n        <div class=\"news-separator\">\r\n            <hr>\r\n        </div>`;\r\n    } else {\r\n        firstNews = false;\r\n    }\r\n\r\n    htmlOutput += `\r\n    <div class=\"news-item\" style=\"margin-bottom: 1vw;\">\r\n        <div style=\"display: flex; align-items: flex-start;\">\r\n            <div class=\"news-date ${isFuture ? \"future-date\" : \"\"}\">\r\n                ${date}\r\n            </div>\r\n            <div class=\"news-text\">\r\n                ${title ? `<div class=\"news-title\">${title}</div>` : \"\"}\r\n                <div class=\"news-body\">${text}</div>\r\n            </div>\r\n        </div>`;\r\n\r\n    // 🔗 Link unterhalb des News-Items\r\n    if (link !== \"\") {\r\n        htmlOutput += `\r\n        <div class=\"news-link\">\r\n            <a href=\"${link}\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n                mehr erfahren →\r\n            </a>\r\n        </div>`;\r\n    }\r\n    \r\n\r\n    htmlOutput += `\r\n    </div>`;\r\n\r\n    previousWasFuture = isFuture;\r\n}\r\n\r\nhtmlOutput += `</div>`;\r\nreturn htmlOutput;\r\n\r\n",
+              "applyDefaultMarkdownStyle" : true,
+              "markdownCss" : ".news-date {\r\n    flex: 0 0 10%;\r\n    font-weight: bold;\r\n    text-align: left;\r\n}\r\n\r\n.future-date {\r\n    color: #DE0930;\r\n}\r\n\r\n.news-text {\r\n    flex: 1;\r\n    padding-left: 1vw;\r\n    margin-right: 5%;\r\n    text-align: justify;\r\n    color: #727070;\r\n}\r\n\r\n.news-title {\r\n    font-weight: bold;\r\n    margin-bottom: 0.2vw;\r\n    color: #727070;\r\n}\r\n\r\n.news-body {\r\n    color: #727070;\r\n}\r\n\r\n.news-link {\r\n    margin-left: 10%;\r\n    margin-right: 5%; \r\n    margin-top: 0.3vw;\r\n    text-align: right;\r\n}\r\n\r\n.news-link a {\r\n    font-size: 0.9em;\r\n    color: #214D7A;\r\n    text-decoration: none;\r\n}\r\n\r\n.news-link a:hover {\r\n    text-decoration: underline;\r\n}\r\n\r\n.news-separator {\r\n    margin-left: 15%;\r\n    padding-bottom: 1vw;\r\n    padding-top: 0.5vw;\r\n    margin-right: 5%;\r\n}\r\n\r\n.future-news-separator {\r\n    margin-left: 15%;\r\n    padding-bottom: 1vw;\r\n    padding-top: 0.5vw;\r\n    margin-right: 5%;\r\n}\r\n\r\n.future-news-separator hr {\r\n    border: none;\r\n    border-top: 2px solid #727070;\r\n}\r\n\r\n.news-separator hr {\r\n    border: none;\r\n    border-top: 1px solid #727070;\r\n}\r\n\r\n\r\n/*.news-date {*/\r\n/*    flex: 0 0 10%;*/\r\n/*    font-weight: bold;*/\r\n/*    text-align: left;*/\r\n/*}*/\r\n\r\n/*.future-date {*/\r\n/*    color: darkred;*/\r\n/*}*/\r\n\r\n/*.news-text {*/\r\n/*    flex: 1;*/\r\n/*    padding-left: 1vw;*/\r\n/*    text-align: left;*/\r\n/*    color: #646B63;*/\r\n/*}*/\r\n\r\n/*.news-link {*/\r\n/*    margin-left: 10%;*/\r\n/*    margin-right: 5%;*/\r\n/*    margin-top: 0.3vw;*/\r\n/*    text-align: right;*/\r\n/*}*/\r\n\r\n/*.news-link a {*/\r\n/*    font-size: 0.9em;*/\r\n/*    color: #3a6ea5;*/\r\n/*    text-decoration: none;*/\r\n/*}*/\r\n\r\n/*.news-link a:hover {*/\r\n/*    text-decoration: underline;*/\r\n/*}*/\r\n\r\n/*.news-separator {*/\r\n/*    margin-left: 15%;*/\r\n/*    padding-bottom: 1vw;*/\r\n/*    padding-top: 0.5vw;*/\r\n/*    margin-right: 5%;*/\r\n/*}*/\r\n\r\n/*.news-separator hr {*/\r\n/*    border: none;*/\r\n/*    border-top: 1px solid #ccc;*/\r\n/*}*/\r\n\r\n\r\n\r\n"
+            },
+            "title" : "Markdown/HTML Card",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "enableDataExport" : false,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "margin" : "",
+            "borderRadius" : ""
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "3b5c00c8-e831-ab71-7be0-9108a80b2c45"
+        },
+        "2b3a8afd-a2d6-5c7a-3791-131525ae9e94" : {
+          "typeFullFqn" : "system.cards.html_card",
+          "type" : "static",
+          "sizeX" : 7.5,
+          "sizeY" : 3,
+          "config" : {
+            "datasources" : [ {
+              "type" : "static",
+              "name" : "function",
+              "dataKeys" : [ {
+                "name" : "f(x)",
+                "type" : "function",
+                "label" : "Random",
+                "color" : "#2196f3",
+                "settings" : { },
+                "_hash" : 0.15479322438769105,
+                "funcBody" : "var value = prevValue + Math.random() * 100 - 50;\nvar multiplier = Math.pow(10, 2 || 0);\nvar value = Math.round(value * multiplier) / multiplier;\nif (value < -1000) {\n\tvalue = -1000;\n} else if (value > 1000) {\n\tvalue = 1000;\n}\nreturn value;"
+              } ]
+            } ],
+            "timewindow" : {
+              "realtime" : {
+                "timewindowMs" : 60000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "rgba(255, 255, 255, 0)",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "8px",
+            "settings" : {
+              "cardHtml" : "<div class='card'></div>",
+              "cardCss" : ".card {\n    font-weight: bold;\n    font-size: 32px;\n    color: #999;\n    width: 100%;\n    height: 100%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n}"
+            },
+            "title" : "HTML Card",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "enableDataExport" : true,
+            "widgetStyle" : { },
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : ""
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "2b3a8afd-a2d6-5c7a-3791-131525ae9e94"
+        },
+        "90905197-5adb-b8d7-6756-5acf00ec5a3b" : {
+          "typeFullFqn" : "system.cards.markdown_card",
+          "type" : "latest",
+          "sizeX" : 5,
+          "sizeY" : 3.5,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "name" : "",
+              "dataKeys" : [ ]
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1747810432124,
+                  "endTimeMs" : 1747896832124
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#FFFFFF00",
+            "color" : "rgba(255, 255, 255, 0.87)",
+            "padding" : "0px",
+            "settings" : {
+              "useMarkdownTextFunction" : true,
+              "markdownTextPattern" : "### Markdown/HTML card\n - **Current entity**: ${entityName}.\n - **Current value**: ${Random}.",
+              "markdownTextFunction" : "var link = \"https://www.youtube.com/embed/GZMICqmbsXI?si=j8kupjOevPtnwu46\";\r\nreturn `<div class=\"video-container\">\r\n    <iframe \r\n      src=${link}\r\n      allowfullscreen>\r\n    </iframe>\r\n  </div>`",
+              "applyDefaultMarkdownStyle" : true,
+              "markdownCss" : ".video-container {\r\n      position: relative;\r\n      width: 100%;\r\n      padding-bottom: 56.25%;\r\n      height: 0;\r\n      overflow: hidden;\r\n      border-radius: 20px;\r\n    }\r\n\r\n    .video-container iframe {\r\n      position: absolute;\r\n      top: 0;\r\n      left: 0;\r\n      width: 100%;\r\n      height: 100%;\r\n      border: 0;\r\n    }"
+            },
+            "title" : "Markdown/HTML Card",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : true,
+            "widgetStyle" : null,
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "enableDataExport" : false,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "borderRadius" : ""
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "90905197-5adb-b8d7-6756-5acf00ec5a3b"
+        },
+        "84f3ef54-80b6-f4f0-8e89-ed4d403d73b7" : {
+          "typeFullFqn" : "system.action_button",
+          "type" : "latest",
+          "sizeX" : 3,
+          "sizeY" : 1,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1734421946072,
+                  "endTimeMs" : 1734508346072
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#FFFFFF01",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "0px",
+            "settings" : {
+              "activatedState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "getAlarmStatus" : {
+                  "severityList" : null,
+                  "typeList" : null
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "disabledState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "getAlarmStatus" : {
+                  "severityList" : null,
+                  "typeList" : null
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "appearance" : {
+                "type" : "outlined",
+                "showLabel" : true,
+                "label" : "Video Guide zum Einstieg",
+                "showIcon" : false,
+                "icon" : "mdi:newspaper-variant-multiple",
+                "iconSize" : 24,
+                "iconSizeUnit" : "px",
+                "mainColor" : "#898989",
+                "backgroundColor" : "#FFFFFF",
+                "autoScale" : true,
+                "customStyle" : {
+                  "enabled" : null,
+                  "hovered" : {
+                    "overrideMainColor" : true,
+                    "mainColor" : "#6F6F6F",
+                    "overrideBackgroundColor" : true,
+                    "backgroundColor" : "#FFFFFF"
+                  },
+                  "pressed" : null,
+                  "activated" : null,
+                  "disabled" : null
+                }
+              }
+            },
+            "title" : "Action button",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "enableDataExport" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "borderRadius" : "8px",
+            "configMode" : "advanced",
+            "actions" : {
+              "click" : [ {
+                "name" : "onClick",
+                "icon" : "more_horiz",
+                "useShowWidgetActionFunction" : null,
+                "showWidgetActionFunction" : "return true;",
+                "type" : "openDashboardState",
+                "targetDashboardStateId" : "video_guide",
+                "setEntityId" : true,
+                "stateEntityParamName" : null,
+                "openRightLayout" : false,
+                "dialogTitle" : "",
+                "dialogHideDashboardToolbar" : true,
+                "dialogWidth" : 40,
+                "dialogHeight" : 65,
+                "openInSeparateDialog" : true,
+                "openInPopover" : false,
+                "id" : "647ef769-ef36-92dc-3802-c2369382c7e8"
+              } ]
+            }
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "84f3ef54-80b6-f4f0-8e89-ed4d403d73b7"
+        },
+        "5b7137ff-44bf-38e6-9b03-814f1c339451" : {
+          "typeFullFqn" : "system.action_button",
+          "type" : "latest",
+          "sizeX" : 3,
+          "sizeY" : 1,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "entityAliasId" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+              "dataKeys" : [ {
+                "name" : "neuigkeiten",
+                "type" : "attribute",
+                "label" : "neuigkeiten",
+                "color" : "#2196f3",
+                "settings" : { },
+                "_hash" : 0.4718384867866531
+              } ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1734421946072,
+                  "endTimeMs" : 1734508346072
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#FFFFFF01",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "0px",
+            "settings" : {
+              "activatedState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "disabledState" : {
+                "action" : "DO_NOTHING",
+                "defaultValue" : false,
+                "getAttribute" : {
+                  "key" : "state",
+                  "scope" : null
+                },
+                "getTimeSeries" : {
+                  "key" : "state"
+                },
+                "dataToValue" : {
+                  "type" : "NONE",
+                  "compareToValue" : true,
+                  "dataToValueFunction" : "/* Should return boolean value */\nreturn data;"
+                }
+              },
+              "appearance" : {
+                "type" : "outlined",
+                "showLabel" : true,
+                "label" : "Neuigkeiten",
+                "showIcon" : false,
+                "icon" : "forward_to_inbox",
+                "iconSize" : 24,
+                "iconSizeUnit" : "px",
+                "mainColor" : "#FFFFFF",
+                "backgroundColor" : "#898989",
+                "autoScale" : true,
+                "customStyle" : {
+                  "enabled" : null,
+                  "hovered" : {
+                    "overrideMainColor" : true,
+                    "mainColor" : "#6F6F6F",
+                    "overrideBackgroundColor" : true,
+                    "backgroundColor" : "#FFFFFF"
+                  },
+                  "pressed" : null,
+                  "activated" : null,
+                  "disabled" : null
+                }
+              }
+            },
+            "title" : "Action button",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "enableDataExport" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "borderRadius" : "8px",
+            "configMode" : "advanced",
+            "actions" : {
+              "click" : [ {
+                "name" : "forward",
+                "icon" : "more_horiz",
+                "useShowWidgetActionFunction" : null,
+                "showWidgetActionFunction" : "return true;",
+                "type" : "openDashboardState",
+                "targetDashboardStateId" : "news_new",
+                "setEntityId" : true,
+                "stateEntityParamName" : null,
+                "openRightLayout" : false,
+                "dialogTitle" : "",
+                "dialogHideDashboardToolbar" : true,
+                "dialogWidth" : 55,
+                "dialogHeight" : 85,
+                "openInSeparateDialog" : true,
+                "openInPopover" : false,
+                "id" : "b83fba11-fc78-5994-667d-6d12a270fddf"
+              } ],
+              "headerButton" : [ {
+                "name" : " ",
+                "buttonType" : "miniFab",
+                "icon" : "mark_email_unread",
+                "buttonColor" : "#ffffff",
+                "buttonFillColor" : "#DE0930",
+                "customButtonStyle" : { },
+                "useShowWidgetActionFunction" : true,
+                "showWidgetActionFunction" : "// console.log(widgetContext);\nreturn false;",
+                "type" : "doNothing",
+                "openInSeparateDialog" : false,
+                "openInPopover" : false,
+                "id" : "647ef769-ef36-92dc-3802-c2369382c7e8"
+              } ]
+            }
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "5b7137ff-44bf-38e6-9b03-814f1c339451"
+        },
+        "6173de98-760a-3068-73b8-ace353023d4b" : {
+          "typeFullFqn" : "system.cards.markdown_card",
+          "type" : "latest",
+          "sizeX" : 5,
+          "sizeY" : 3.5,
+          "config" : {
+            "datasources" : [ {
+              "type" : "entity",
+              "name" : "",
+              "dataKeys" : [ ],
+              "alarmFilterConfig" : {
+                "statusList" : [ "ACTIVE" ]
+              }
+            } ],
+            "timewindow" : {
+              "displayValue" : "",
+              "selectedTab" : 0,
+              "realtime" : {
+                "realtimeType" : 1,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "history" : {
+                "historyType" : 0,
+                "interval" : 1000,
+                "timewindowMs" : 60000,
+                "fixedTimewindow" : {
+                  "startTimeMs" : 1769514333680,
+                  "endTimeMs" : 1769600733680
+                },
+                "quickInterval" : "CURRENT_DAY",
+                "hideInterval" : false,
+                "hideLastInterval" : false,
+                "hideFixedInterval" : false,
+                "hideQuickInterval" : false
+              },
+              "aggregation" : {
+                "type" : "AVG",
+                "limit" : 25000
+              }
+            },
+            "showTitle" : false,
+            "backgroundColor" : "#FFFFFF01",
+            "color" : "rgba(0, 0, 0, 0.87)",
+            "padding" : "0px",
+            "settings" : {
+              "useMarkdownTextFunction" : true,
+              "markdownTextPattern" : "",
+              "markdownTextFunction" : "return `<div> </div>`;\n",
+              "applyDefaultMarkdownStyle" : true,
+              "markdownCss" : "/*.inner-container td,li {*/\r\n/*    color: #646B63; */\r\n/*}*/\r\n.inner-container table {\r\n    margin-top: 12vw;\r\n    padding: 0px;\r\n    \r\n}\r\n\r\n.outer-container .inner-container li {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0.2vw;\r\n    margin-left: 1vw;\r\n}\r\n.outer-container .inner-container td {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0.2vw; \r\n    margin-left: 0.04vw;\r\n}\r\n\r\n.outer-container .inner-container tr {\r\n    color: #646B63;\r\n    font-size: 16px;/*0.7vw;*/ \r\n    /*line-height: 0.7vw;*/\r\n    margin-bottom: 0.2vw; \r\n}\r\n\r\n.bullet::before {\r\n    content: \"•\"; \r\n    font-size: 1.2vw;\r\n    line-height: 1.2vw;\r\n    color: #646B63; \r\n    display: inline-block;\r\n    margin-right: 0.6vw; \r\n}"
+            },
+            "title" : "Markdown/HTML Card",
+            "showTitleIcon" : false,
+            "iconColor" : "rgba(0, 0, 0, 0.87)",
+            "iconSize" : "24px",
+            "titleTooltip" : "",
+            "dropShadow" : false,
+            "enableFullscreen" : false,
+            "widgetStyle" : { },
+            "titleStyle" : {
+              "fontSize" : "16px",
+              "fontWeight" : 400
+            },
+            "showLegend" : false,
+            "useDashboardTimewindow" : true,
+            "displayTimewindow" : true,
+            "enableDataExport" : false,
+            "widgetCss" : "",
+            "pageSize" : 1024,
+            "noDataDisplayMessage" : "",
+            "actions" : {
+              "elementClick" : [ ],
+              "headerButton" : [ {
+                "name" : "News iFrame",
+                "buttonType" : "raised",
+                "showIcon" : true,
+                "icon" : "more_horiz",
+                "buttonColor" : "#ffffff",
+                "buttonFillColor" : "var(--tb-primary-500)",
+                "customButtonStyle" : { },
+                "useShowWidgetActionFunction" : null,
+                "showWidgetActionFunction" : "return true;",
+                "type" : "openDashboardState",
+                "targetDashboardStateId" : "news",
+                "setEntityId" : false,
+                "stateEntityParamName" : null,
+                "openRightLayout" : false,
+                "dialogTitle" : " ",
+                "dialogHideDashboardToolbar" : false,
+                "dialogWidth" : 60,
+                "dialogHeight" : 70,
+                "openInSeparateDialog" : true,
+                "openInPopover" : false,
+                "id" : "05e4933e-22b0-fb30-a744-946bc53772e1"
+              } ]
+            }
+          },
+          "row" : 0,
+          "col" : 0,
+          "id" : "6173de98-760a-3068-73b8-ace353023d4b"
+        }
+      },
+      "states" : {
+        "default" : {
+          "name" : "Wilkommen",
+          "root" : true,
+          "layouts" : {
+            "main" : {
+              "widgets" : {
+                "0d24d1af-65c6-551a-3434-226a947212e2" : {
+                  "sizeX" : 40,
+                  "sizeY" : 14,
+                  "row" : 0,
+                  "col" : 80
+                },
+                "0795bb2b-b547-c2c9-536a-c0389d0a0ab7" : {
+                  "sizeX" : 44,
+                  "sizeY" : 35,
+                  "row" : 10,
+                  "col" : 36
+                },
+                "a06ed6e1-7c97-a47a-3b15-24844b655805" : {
+                  "sizeX" : 26,
+                  "sizeY" : 4,
+                  "row" : 40,
+                  "col" : 94
+                },
+                "e2c22c3a-e8d2-a932-53ff-8c24f6c61c16" : {
+                  "sizeX" : 26,
+                  "sizeY" : 4,
+                  "row" : 33,
+                  "col" : 94
+                },
+                "19b23865-7212-fcdd-4f91-ebe5166ce831" : {
+                  "sizeX" : 20,
+                  "sizeY" : 4,
+                  "row" : 18,
+                  "col" : 97
+                },
+                "298fcea4-b0b1-f232-a618-3211e801f38e" : {
+                  "sizeX" : 26,
+                  "sizeY" : 4,
+                  "row" : 47,
+                  "col" : 94
+                },
+                "f89047c4-d16f-b62a-9d8d-9eb87e5007b2" : {
+                  "sizeX" : 24,
+                  "sizeY" : 14,
+                  "row" : 51,
+                  "col" : 95
+                },
+                "3f127de6-44bb-bc6c-a761-9d647355e996" : {
+                  "sizeX" : 18,
+                  "sizeY" : 3,
+                  "row" : 45,
+                  "col" : 58
+                },
+                "2b3a8afd-a2d6-5c7a-3791-131525ae9e94" : {
+                  "sizeX" : 2,
+                  "sizeY" : 14,
+                  "row" : 30,
+                  "col" : 120
+                },
+                "84f3ef54-80b6-f4f0-8e89-ed4d403d73b7" : {
+                  "sizeX" : 18,
+                  "sizeY" : 3,
+                  "row" : 45,
+                  "col" : 39
+                },
+                "5b7137ff-44bf-38e6-9b03-814f1c339451" : {
+                  "sizeX" : 26,
+                  "sizeY" : 4,
+                  "row" : 26,
+                  "col" : 94
+                },
+                "6173de98-760a-3068-73b8-ace353023d4b" : {
+                  "sizeX" : 15,
+                  "sizeY" : 5,
+                  "mobileHide" : true,
+                  "desktopHide" : true,
+                  "resizable" : true,
+                  "row" : 59,
+                  "col" : 77
+                }
+              },
+              "gridSettings" : {
+                "backgroundColor" : "#D5D5D5",
+                "columns" : 120,
+                "margin" : 5,
+                "outerMargin" : true,
+                "backgroundSizeMode" : "100%",
+                "autoFillHeight" : false,
+                "backgroundImageUrl" : "tb-image;/api/images/tenant/hintergrund2p2.png",
+                "mobileAutoFillHeight" : false,
+                "mobileRowHeight" : 70,
+                "layoutType" : "default",
+                "minColumns" : 120,
+                "viewFormat" : "grid",
+                "rowHeight" : 70
+              }
+            }
+          }
+        },
+        "issue_form" : {
+          "name" : "issue_form",
+          "root" : false,
+          "layouts" : {
+            "main" : {
+              "widgets" : {
+                "c7f80a69-cc59-46e1-c31f-612afe1e2f1a" : {
+                  "sizeX" : 24,
+                  "sizeY" : 17,
+                  "row" : 0,
+                  "col" : 0
+                }
+              },
+              "gridSettings" : {
+                "backgroundColor" : "#1E1F22",
+                "columns" : 24,
+                "margin" : 10,
+                "outerMargin" : true,
+                "backgroundSizeMode" : "100%",
+                "autoFillHeight" : false,
+                "backgroundImageUrl" : null,
+                "mobileAutoFillHeight" : false,
+                "mobileRowHeight" : 70,
+                "layoutType" : "default",
+                "minColumns" : 24,
+                "viewFormat" : "grid",
+                "rowHeight" : 70
+              }
+            }
+          }
+        },
+        "personal_credentials" : {
+          "name" : "Ihre Daten",
+          "root" : false,
+          "layouts" : {
+            "main" : {
+              "widgets" : {
+                "5c52821f-0255-afc8-b349-72adb53969b6" : {
+                  "sizeX" : 22,
+                  "sizeY" : 8,
+                  "row" : 0,
+                  "col" : 1
+                }
+              },
+              "gridSettings" : {
+                "backgroundColor" : "#FFFFFF",
+                "columns" : 24,
+                "margin" : 10,
+                "outerMargin" : true,
+                "backgroundSizeMode" : "100%",
+                "autoFillHeight" : false,
+                "backgroundImageUrl" : null,
+                "mobileAutoFillHeight" : false,
+                "mobileRowHeight" : 70,
+                "layoutType" : "default"
+              }
+            }
+          }
+        },
+        "news" : {
+          "name" : "Neuigkeiten",
+          "root" : false,
+          "layouts" : {
+            "main" : {
+              "widgets" : {
+                "c69b7629-0534-4ed2-448c-5ef65c3c439c" : {
+                  "sizeX" : 24,
+                  "sizeY" : 11,
+                  "row" : 0,
+                  "col" : 0
+                }
+              },
+              "gridSettings" : {
+                "backgroundColor" : "#D5D5D5",
+                "columns" : 24,
+                "margin" : 10,
+                "outerMargin" : true,
+                "backgroundSizeMode" : "100%",
+                "autoFillHeight" : false,
+                "backgroundImageUrl" : null,
+                "mobileAutoFillHeight" : false,
+                "mobileRowHeight" : 70,
+                "layoutType" : "default",
+                "minColumns" : 24,
+                "viewFormat" : "grid",
+                "rowHeight" : 70
+              }
+            }
+          }
+        },
+        "service" : {
+          "name" : "Ihre Ansprechpartner",
+          "root" : false,
+          "layouts" : {
+            "main" : {
+              "widgets" : {
+                "a8385aa0-6db4-4594-83bb-9e70aa482c3a" : {
+                  "sizeX" : 22,
+                  "sizeY" : 8,
+                  "row" : 0,
+                  "col" : 1
+                }
+              },
+              "gridSettings" : {
+                "backgroundColor" : "#FFFFFF",
+                "columns" : 24,
+                "margin" : 10,
+                "outerMargin" : true,
+                "backgroundSizeMode" : "100%",
+                "autoFillHeight" : false,
+                "backgroundImageUrl" : null,
+                "mobileAutoFillHeight" : false,
+                "mobileRowHeight" : 70,
+                "layoutType" : "default"
+              }
+            }
+          }
+        },
+        "package_details" : {
+          "name" : "Details zu Ihrem Paket",
+          "root" : false,
+          "layouts" : {
+            "main" : {
+              "widgets" : {
+                "4033d97c-ac53-4945-b641-c1d44c2158da" : {
+                  "sizeX" : 21,
+                  "sizeY" : 4,
+                  "row" : 6,
+                  "col" : 1
+                },
+                "b0a3ef4a-ec88-d5c2-b9a9-4e154b71111d" : {
+                  "sizeX" : 20,
+                  "sizeY" : 6,
+                  "row" : 0,
+                  "col" : 2
+                }
+              },
+              "gridSettings" : {
+                "backgroundColor" : "#FFFFFF",
+                "columns" : 24,
+                "margin" : 10,
+                "outerMargin" : true,
+                "backgroundSizeMode" : "100%",
+                "autoFillHeight" : false,
+                "backgroundImageUrl" : null,
+                "mobileAutoFillHeight" : false,
+                "mobileRowHeight" : 70,
+                "layoutType" : "default"
+              }
+            }
+          }
+        },
+        "tutorial" : {
+          "name" : "Tutorial zum Einstieg",
+          "root" : false,
+          "layouts" : {
+            "main" : {
+              "widgets" : {
+                "af2b5fdc-a332-d4b9-f6d0-db1e65e00928" : {
+                  "sizeX" : 24,
+                  "sizeY" : 11,
+                  "row" : 0,
+                  "col" : 0
+                }
+              },
+              "gridSettings" : {
+                "backgroundColor" : "#FFFFFF",
+                "columns" : 24,
+                "margin" : 10,
+                "outerMargin" : true,
+                "backgroundSizeMode" : "100%",
+                "autoFillHeight" : false,
+                "backgroundImageUrl" : null,
+                "mobileAutoFillHeight" : false,
+                "mobileRowHeight" : 70,
+                "layoutType" : "default"
+              }
+            }
+          }
+        },
+        "news_new" : {
+          "name" : "Neuigkeiten",
+          "root" : false,
+          "layouts" : {
+            "main" : {
+              "widgets" : {
+                "3b5c00c8-e831-ab71-7be0-9108a80b2c45" : {
+                  "sizeX" : 23,
+                  "sizeY" : 15,
+                  "row" : 0,
+                  "col" : 1
+                }
+              },
+              "gridSettings" : {
+                "backgroundColor" : "#FFFFFF",
+                "columns" : 24,
+                "margin" : 10,
+                "outerMargin" : true,
+                "backgroundSizeMode" : "100%",
+                "autoFillHeight" : false,
+                "backgroundImageUrl" : null,
+                "mobileAutoFillHeight" : false,
+                "mobileRowHeight" : 70,
+                "layoutType" : "default"
+              }
+            }
+          }
+        },
+        "video_guide" : {
+          "name" : "Video Guide",
+          "root" : false,
+          "layouts" : {
+            "main" : {
+              "widgets" : {
+                "90905197-5adb-b8d7-6756-5acf00ec5a3b" : {
+                  "sizeX" : 24,
+                  "sizeY" : 14,
+                  "row" : 1,
+                  "col" : 0
+                }
+              },
+              "gridSettings" : {
+                "layoutType" : "default",
+                "backgroundColor" : "#FFFFFF",
+                "columns" : 24,
+                "margin" : 10,
+                "outerMargin" : true,
+                "backgroundSizeMode" : "100%",
+                "minColumns" : 24,
+                "viewFormat" : "grid",
+                "autoFillHeight" : false,
+                "rowHeight" : 70,
+                "backgroundImageUrl" : null,
+                "mobileAutoFillHeight" : false,
+                "mobileRowHeight" : 70
+              }
+            }
+          }
+        }
+      },
+      "entityAliases" : {
+        "b936078f-30b6-b8d0-0092-7d614f8b2097" : {
+          "id" : "b936078f-30b6-b8d0-0092-7d614f8b2097",
+          "alias" : "current_User",
+          "filter" : {
+            "type" : "singleEntity",
+            "resolveMultiple" : false,
+            "singleEntity" : {
+              "entityType" : "CURRENT_USER",
+              "id" : "13814000-1dd2-11b2-8080-808080808080"
+            }
+          }
+        },
+        "d22d0287-c7ab-d1be-8630-cdab3e95867a" : {
+          "id" : "d22d0287-c7ab-d1be-8630-cdab3e95867a",
+          "alias" : "current_Mandant",
+          "filter" : {
+            "type" : "singleEntity",
+            "resolveMultiple" : false,
+            "singleEntity" : {
+              "entityType" : "TENANT",
+              "id" : "5646cfc0-cb44-11ee-aa14-6104aad020ec"
+            }
+          }
+        },
+        "ab1da36d-cc5c-789e-91be-ed8413a4fc2a" : {
+          "id" : "ab1da36d-cc5c-789e-91be-ed8413a4fc2a",
+          "alias" : "this",
+          "filter" : {
+            "type" : "singleEntity",
+            "resolveMultiple" : false,
+            "singleEntity" : {
+              "entityType" : "CURRENT_TENANT",
+              "id" : "13814000-1dd2-11b2-8080-808080808080"
+            }
+          }
+        }
+      },
+      "filters" : { },
+      "timewindow" : {
+        "displayValue" : "",
+        "hideAggregation" : false,
+        "hideAggInterval" : false,
+        "hideTimezone" : false,
+        "selectedTab" : 0,
+        "realtime" : {
+          "realtimeType" : 0,
+          "interval" : 1000,
+          "timewindowMs" : 60000,
+          "quickInterval" : "CURRENT_DAY"
+        },
+        "history" : {
+          "historyType" : 0,
+          "interval" : 1000,
+          "timewindowMs" : 60000,
+          "fixedTimewindow" : {
+            "startTimeMs" : 1707834653643,
+            "endTimeMs" : 1707921053643
+          },
+          "quickInterval" : "CURRENT_DAY"
+        },
+        "aggregation" : {
+          "type" : "AVG",
+          "limit" : 25000
+        }
+      },
+      "settings" : {
+        "stateControllerId" : "entity",
+        "showTitle" : false,
+        "showDashboardsSelect" : false,
+        "showEntitiesSelect" : false,
+        "showDashboardTimewindow" : false,
+        "showDashboardExport" : false,
+        "toolbarAlwaysOpen" : true,
+        "titleColor" : "rgba(0,0,0,0.870588)",
+        "showDashboardLogo" : false,
+        "dashboardLogoUrl" : null,
+        "hideToolbar" : true,
+        "showFilters" : true,
+        "showUpdateDashboardImage" : true,
+        "dashboardCss" : ""
+      }
+    },
+    "name" : "Willkommen",
+    "resources" : null,
+    "assignedCustomers" : null,
+    "customerId" : null,
+    "externalId" : null,
+    "id" : {
+      "entityType" : "DASHBOARD",
+      "id" : "3bb1de30-10ba-11f1-ba49-2332570d66f1"
+    },
+    "ownerId" : null
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "entityType" : "ASSET",
+  "entity" : {
+    "additionalInfo" : null,
+    "assetProfileId" : {
+      "entityType" : "ASSET_PROFILE",
+      "id" : "fe026880-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "13814000-1dd2-11b2-8080-808080808080"
+    },
+    "externalId" : null,
+    "id" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "label" : null,
+    "name" : "Swimming pool SCADA system",
+    "ownerId" : null,
+    "type" : "Swimming pool SCADA system"
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe0b4220-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10363
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe104b30-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10365
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe13a690-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10367
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe172900-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10369
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe1bbce0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10371
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe1f1840-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10373
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe222581-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10375
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe24e4a0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10377
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe2755a0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10379
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe2b4d40-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10381
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe2de551-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10383
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe3119a0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10385
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe336390-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10387
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "ASSET",
+      "id" : "fe03ef20-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe3649c0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Contains",
+    "typeGroup" : "COMMON",
+    "version" : 10389
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "drainSegmentFlowing",
+      "lastUpdateTs" : 1773044069305,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "fillSegmentFlowing",
+      "lastUpdateTs" : 1773044069478,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "filterSegmentFlowing",
+      "lastUpdateTs" : 1773044069478,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "heatSegmentFlowing",
+      "lastUpdateTs" : 1773044069479,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "phFilterSegmentFlowing",
+      "lastUpdateTs" : 1773044069479,
+      "longValue" : null,
+      "strValue" : null
+    } ]
+  },
+  "calculatedFields" : [ ]
+}

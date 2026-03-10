@@ -1,0 +1,260 @@
+{
+  "entityType" : "DEVICE",
+  "entity" : {
+    "additionalInfo" : {
+      "gateway" : true
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "13814000-1dd2-11b2-8080-808080808080"
+    },
+    "deviceData" : {
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "deviceProfileId" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "3e966bb0-3935-11ef-b492-e3e7cf2be7ec"
+    },
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "label" : null,
+    "name" : "Pool System Gateway",
+    "ownerId" : null,
+    "softwareId" : null,
+    "type" : "default"
+  },
+  "credentials" : {
+    "credentialsId" : "inJTOwugN0NPpxaT7DBU",
+    "credentialsType" : "ACCESS_TOKEN",
+    "credentialsValue" : null
+  },
+  "relations" : [ {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe0b4220-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10364
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe104b30-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10366
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe13a690-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10368
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe172900-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10370
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe1bbce0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10372
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe1f1840-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10374
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe222581-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10376
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe24e4a0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10378
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe2755a0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10380
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe2b4d40-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10382
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe2de551-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10384
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe3119a0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10386
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe336390-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10388
+  }, {
+    "additionalInfo" : null,
+    "from" : {
+      "entityType" : "DEVICE",
+      "id" : "fe066020-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "to" : {
+      "entityType" : "DEVICE",
+      "id" : "fe3649c0-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "type" : "Created",
+    "typeGroup" : "COMMON",
+    "version" : 10390
+  } ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ {
+      "booleanValue" : false,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "active",
+      "lastUpdateTs" : 1773044697835,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : null,
+      "key" : "inactivityAlarmTime",
+      "lastUpdateTs" : 1773044697806,
+      "longValue" : 1773044697803,
+      "strValue" : null
+    } ],
+    "SHARED_SCOPE" : [ {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : "{\"mode\":\"basic\",\"name\":\"Pool connector\",\"type\":\"modbus\",\"enableRemoteLogging\":false,\"logLevel\":\"INFO\",\"sendDataOnlyOnChange\":false,\"configuration\":\"poolConnector.json\",\"configurationJson\":{\"master\":{\"slaves\":[{\"name\":\"Main intake valve\",\"host\":\"host.docker.internal\",\"port\":5021,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":1,\"deviceName\":\"Main intake valve\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"opened\",\"type\":\"bits\",\"functionCode\":1,\"objectsCount\":8,\"address\":0,\"bit\":7}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"setOpened\",\"type\":\"bits\",\"functionCode\":5,\"objectsCount\":1,\"address\":0}]},{\"name\":\"Water pump\",\"host\":\"host.docker.internal\",\"port\":5022,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":2,\"deviceName\":\"Water pump\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"running\",\"type\":\"bits\",\"functionCode\":1,\"objectsCount\":8,\"address\":0,\"bit\":7},{\"tag\":\"flowRate\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":1,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":5000}},{\"tag\":\"vibration\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":2,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":10000}},{\"tag\":\"temperature\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":3,\"divider\":10,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":10000}},{\"tag\":\"powerConsumption\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":4,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":10000}},{\"tag\":\"rotationSpeed\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":5,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":10000}},{\"tag\":\"pressure\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":6,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":10000}}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"setRunning\",\"type\":\"bits\",\"functionCode\":5,\"objectsCount\":1,\"address\":0}]},{\"name\":\"Sand filter\",\"host\":\"host.docker.internal\",\"port\":5023,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":3,\"deviceName\":\"Sand filter\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"flowRate\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":0,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":5000}},{\"tag\":\"mode\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":1},{\"tag\":\"filterLifeRemaining\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":2},{\"tag\":\"rotationSpeed\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":3,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":10000}},{\"tag\":\"pressure\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":5},{\"tag\":\"vibration\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":6,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":10000}}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"setMode\",\"type\":\"16uint\",\"functionCode\":6,\"objectsCount\":1,\"address\":1},{\"tag\":\"setPressureUnits\",\"type\":\"16uint\",\"functionCode\":6,\"objectsCount\":1,\"address\":4}]},{\"name\":\"Throughpass valve\",\"host\":\"host.docker.internal\",\"port\":5024,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":4,\"deviceName\":\"Throughpass valve\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"opened\",\"type\":\"bits\",\"functionCode\":1,\"objectsCount\":8,\"address\":0,\"bit\":7}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"setOpened\",\"type\":\"bits\",\"functionCode\":5,\"objectsCount\":1,\"address\":0}]},{\"name\":\"Heat pump\",\"host\":\"host.docker.internal\",\"port\":5025,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":3000,\"unitId\":5,\"deviceName\":\"Heat pump\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"running\",\"type\":\"bits\",\"functionCode\":1,\"objectsCount\":8,\"address\":0,\"bit\":7},{\"tag\":\"targetTemperature\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":0,\"divider\":10},{\"tag\":\"currentInTemperature\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":1,\"divider\":10},{\"tag\":\"currentOutTemperature\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":2,\"divider\":10},{\"tag\":\"powerConsumption\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":3,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":10000}},{\"tag\":\"ambientTemperature\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":4,\"divider\":10,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":10000}},{\"tag\":\"rotationSpeed\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":5,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":10000}},{\"tag\":\"compressorTemperature\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":6,\"divider\":10,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":5000}},{\"tag\":\"vibration\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":7,\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":10000}},{\"tag\":\"refrigerantPressure\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":8}],\"attributeUpdates\":[{\"tag\":\"targetTemperature\",\"type\":\"32int\",\"functionCode\":6,\"objectsCount\":1,\"address\":0,\"multiplier\":10}],\"rpc\":[{\"tag\":\"setRunning\",\"type\":\"bits\",\"functionCode\":5,\"objectsCount\":1,\"address\":0}]},{\"name\":\"Filter PH sensor\",\"host\":\"host.docker.internal\",\"port\":5026,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":6,\"deviceName\":\"Filter PH sensor\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_REPORT_PERIOD\",\"reportPeriod\":5000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"phLevel\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":0,\"divider\":10}],\"attributeUpdates\":[],\"rpc\":[]},{\"name\":\"Heat pump intake valve\",\"host\":\"host.docker.internal\",\"port\":5027,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":7,\"deviceName\":\"Heat pump intake valve\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"opened\",\"type\":\"bits\",\"functionCode\":1,\"objectsCount\":8,\"address\":0,\"bit\":7}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"setOpened\",\"type\":\"bits\",\"functionCode\":5,\"objectsCount\":1,\"address\":0}]},{\"name\":\"Heat pump outgoing valve\",\"host\":\"host.docker.internal\",\"port\":5028,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":8,\"deviceName\":\"Heat pump outgoing valve\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"opened\",\"type\":\"bits\",\"functionCode\":1,\"objectsCount\":8,\"address\":0,\"bit\":7}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"setOpened\",\"type\":\"bits\",\"functionCode\":5,\"objectsCount\":1,\"address\":0}]},{\"name\":\"Pool intake valve\",\"host\":\"host.docker.internal\",\"port\":5029,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":9,\"deviceName\":\"Pool intake valve\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"opened\",\"type\":\"bits\",\"functionCode\":1,\"objectsCount\":8,\"address\":0,\"bit\":7}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"setOpened\",\"type\":\"bits\",\"functionCode\":5,\"objectsCount\":1,\"address\":0}]},{\"name\":\"Pool weir valve\",\"host\":\"host.docker.internal\",\"port\":5030,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":10,\"deviceName\":\"Pool weir valve\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"opened\",\"type\":\"bits\",\"functionCode\":1,\"objectsCount\":8,\"address\":0,\"bit\":7}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"setOpened\",\"type\":\"bits\",\"functionCode\":5,\"objectsCount\":1,\"address\":0}]},{\"name\":\"Pool drain valve\",\"host\":\"host.docker.internal\",\"port\":5031,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":11,\"deviceName\":\"Pool drain valve\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"opened\",\"type\":\"bits\",\"functionCode\":1,\"objectsCount\":8,\"address\":0,\"bit\":7}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"setOpened\",\"type\":\"bits\",\"functionCode\":5,\"objectsCount\":1,\"address\":0}]},{\"name\":\"Water level meter\",\"host\":\"host.docker.internal\",\"port\":5032,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":12,\"deviceName\":\"Water level meter\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"waterLevel\",\"type\":\"16uint\",\"functionCode\":3,\"objectsCount\":1,\"address\":0}],\"attributeUpdates\":[],\"rpc\":[]},{\"name\":\"Water pump outgoing valve\",\"host\":\"host.docker.internal\",\"port\":5033,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":13,\"deviceName\":\"Water pump outgoing valve\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"opened\",\"type\":\"bits\",\"functionCode\":1,\"objectsCount\":8,\"address\":0,\"bit\":7}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"setOpened\",\"type\":\"bits\",\"functionCode\":5,\"objectsCount\":1,\"address\":0}]},{\"name\":\"Drain valve\",\"host\":\"host.docker.internal\",\"port\":5034,\"type\":\"tcp\",\"method\":\"socket\",\"timeout\":3,\"byteOrder\":\"BIG\",\"wordOrder\":\"LITTLE\",\"retries\":true,\"retryOnEmpty\":true,\"retryOnInvalid\":true,\"pollPeriod\":1000,\"unitId\":14,\"deviceName\":\"Drain valve\",\"deviceType\":\"default\",\"reportStrategy\":{\"type\":\"ON_CHANGE_OR_REPORT_PERIOD\",\"reportPeriod\":30000},\"connectAttemptTimeMs\":3000,\"connectAttemptCount\":3,\"waitAfterFailedAttemptsMs\":30000,\"attributes\":[],\"timeseries\":[{\"tag\":\"opened\",\"type\":\"bits\",\"functionCode\":1,\"objectsCount\":8,\"address\":0,\"bit\":7}],\"attributeUpdates\":[],\"rpc\":[{\"tag\":\"setOpened\",\"type\":\"bits\",\"functionCode\":5,\"objectsCount\":1,\"address\":0}]}]},\"slave\":{}}}",
+      "key" : "Pool connector",
+      "lastUpdateTs" : 1773044068007,
+      "longValue" : null,
+      "strValue" : null
+    }, {
+      "booleanValue" : null,
+      "doubleValue" : null,
+      "jsonValue" : "[\"Pool connector\"]",
+      "key" : "active_connectors",
+      "lastUpdateTs" : 1773044068007,
+      "longValue" : null,
+      "strValue" : null
+    } ]
+  },
+  "calculatedFields" : [ ]
+}

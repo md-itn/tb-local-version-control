@@ -1,0 +1,342 @@
+{
+  "entityType" : "ASSET_PROFILE",
+  "entity" : {
+    "default" : false,
+    "defaultDashboardId" : null,
+    "defaultEdgeRuleChainId" : null,
+    "defaultQueueName" : null,
+    "defaultRuleChainId" : null,
+    "description" : null,
+    "externalId" : null,
+    "id" : {
+      "entityType" : "ASSET_PROFILE",
+      "id" : "fe026880-1b8f-11f1-92f4-eb31fa0c4934"
+    },
+    "image" : null,
+    "name" : "Swimming pool SCADA system"
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ {
+    "configuration" : {
+      "type" : "SCRIPT",
+      "arguments" : {
+        "filterSegmentFlowing" : {
+          "defaultValue" : "false",
+          "refEntityKey" : {
+            "key" : "filterSegmentFlowing",
+            "scope" : "SERVER_SCOPE",
+            "type" : "ATTRIBUTE"
+          }
+        },
+        "sandFilterMode" : {
+          "defaultValue" : "0",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe13a690-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "mode",
+            "type" : "TS_LATEST"
+          }
+        }
+      },
+      "expression" : "var drainSegmentFlowing = filterSegmentFlowing && sandFilterMode == 2;\n\nreturn {\n    \"drainSegmentFlowing\": drainSegmentFlowing\n};",
+      "output" : {
+        "type" : "ATTRIBUTES",
+        "scope" : "SERVER_SCOPE",
+        "strategy" : {
+          "type" : "RULE_CHAIN"
+        }
+      }
+    },
+    "configurationVersion" : 0,
+    "debugSettings" : {
+      "allEnabled" : false,
+      "allEnabledUntil" : 1773044969177,
+      "failuresEnabled" : true
+    },
+    "name" : "Drain Segment Flowing",
+    "tenantId" : {
+      "entityType" : "TENANT",
+      "id" : "3e671e50-3935-11ef-b492-e3e7cf2be7ec"
+    },
+    "type" : "SCRIPT"
+  }, {
+    "configuration" : {
+      "type" : "SCRIPT",
+      "arguments" : {
+        "phFilterSegmentFlowing" : {
+          "defaultValue" : "false",
+          "refEntityKey" : {
+            "key" : "phFilterSegmentFlowing",
+            "scope" : "SERVER_SCOPE",
+            "type" : "ATTRIBUTE"
+          }
+        },
+        "poolIntakeValveOpened" : {
+          "defaultValue" : "0",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe2755a0-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "opened",
+            "type" : "TS_LATEST"
+          }
+        }
+      },
+      "expression" : "var fillSegmentFlowing = phFilterSegmentFlowing && poolIntakeValveOpened == 1;\n\nreturn {\n    \"fillSegmentFlowing\": fillSegmentFlowing\n};",
+      "output" : {
+        "type" : "ATTRIBUTES",
+        "scope" : "SERVER_SCOPE",
+        "strategy" : {
+          "type" : "RULE_CHAIN"
+        }
+      }
+    },
+    "configurationVersion" : 0,
+    "debugSettings" : {
+      "allEnabled" : false,
+      "allEnabledUntil" : 1773044969207,
+      "failuresEnabled" : true
+    },
+    "name" : "Fill Segment Flowing",
+    "tenantId" : {
+      "entityType" : "TENANT",
+      "id" : "3e671e50-3935-11ef-b492-e3e7cf2be7ec"
+    },
+    "type" : "SCRIPT"
+  }, {
+    "configuration" : {
+      "type" : "SCRIPT",
+      "arguments" : {
+        "mainIntakeValveOpened" : {
+          "defaultValue" : "0",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe0b4220-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "opened",
+            "type" : "TS_LATEST"
+          }
+        },
+        "poolDrainValveOpened" : {
+          "defaultValue" : "0",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe2de551-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "opened",
+            "type" : "TS_LATEST"
+          }
+        },
+        "poolWeirValveOpened" : {
+          "defaultValue" : "0",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe2b4d40-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "opened",
+            "type" : "TS_LATEST"
+          }
+        },
+        "waterLevel" : {
+          "defaultValue" : "0",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe3119a0-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "waterLevel",
+            "type" : "TS_LATEST"
+          }
+        },
+        "waterPumpActive" : {
+          "defaultValue" : "false",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe104b30-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "active",
+            "scope" : "SERVER_SCOPE",
+            "type" : "ATTRIBUTE"
+          }
+        },
+        "waterPumpOutgoingValveOpened" : {
+          "defaultValue" : "0",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe336390-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "opened",
+            "type" : "TS_LATEST"
+          }
+        },
+        "waterPumpRunning" : {
+          "defaultValue" : "0",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe104b30-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "running",
+            "type" : "TS_LATEST"
+          }
+        }
+      },
+      "expression" : "var filterSegmentFlowing = waterPumpActive && calculateFilterSegment();\n\nreturn {\n    \"filterSegmentFlowing\": filterSegmentFlowing\n};\n\nfunction calculateFilterSegment() {\n    if (!(waterPumpOutgoingValveOpened == 1 && waterPumpRunning == 1)) {\n        return false;\n    }\n    \n    return (\n        (poolDrainValveOpened == 1 && waterLevel > 0) ||\n        (poolWeirValveOpened == 1 && waterLevel > 89) ||\n        mainIntakeValveOpened == 1\n    );\n}",
+      "output" : {
+        "type" : "ATTRIBUTES",
+        "scope" : "SERVER_SCOPE",
+        "strategy" : {
+          "type" : "RULE_CHAIN"
+        }
+      }
+    },
+    "configurationVersion" : 0,
+    "debugSettings" : {
+      "allEnabled" : false,
+      "allEnabledUntil" : 1773044969213,
+      "failuresEnabled" : true
+    },
+    "name" : "Filter Segment Flowing",
+    "tenantId" : {
+      "entityType" : "TENANT",
+      "id" : "3e671e50-3935-11ef-b492-e3e7cf2be7ec"
+    },
+    "type" : "SCRIPT"
+  }, {
+    "configuration" : {
+      "type" : "SCRIPT",
+      "arguments" : {
+        "drainSegmentFlowing" : {
+          "defaultValue" : "false",
+          "refEntityKey" : {
+            "key" : "drainSegmentFlowing",
+            "scope" : "SERVER_SCOPE",
+            "type" : "ATTRIBUTE"
+          }
+        },
+        "filterSegmentFlowing" : {
+          "defaultValue" : "false",
+          "refEntityKey" : {
+            "key" : "filterSegmentFlowing",
+            "scope" : "SERVER_SCOPE",
+            "type" : "ATTRIBUTE"
+          }
+        },
+        "heatPumpIntakeValveOpened" : {
+          "defaultValue" : "0",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe222581-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "opened",
+            "type" : "TS_LATEST"
+          }
+        }
+      },
+      "expression" : "var heatSegmentFlowing = filterSegmentFlowing && !drainSegmentFlowing && heatPumpIntakeValveOpened == 1;\n\nreturn {\n    \"heatSegmentFlowing\": heatSegmentFlowing\n};",
+      "output" : {
+        "type" : "ATTRIBUTES",
+        "scope" : "SERVER_SCOPE",
+        "strategy" : {
+          "type" : "RULE_CHAIN"
+        }
+      }
+    },
+    "configurationVersion" : 0,
+    "debugSettings" : {
+      "allEnabled" : false,
+      "allEnabledUntil" : 1773044969218,
+      "failuresEnabled" : true
+    },
+    "name" : "Heat Segment Flowing",
+    "tenantId" : {
+      "entityType" : "TENANT",
+      "id" : "3e671e50-3935-11ef-b492-e3e7cf2be7ec"
+    },
+    "type" : "SCRIPT"
+  }, {
+    "configuration" : {
+      "type" : "SCRIPT",
+      "arguments" : {
+        "drainSegmentFlowing" : {
+          "defaultValue" : "false",
+          "refEntityKey" : {
+            "key" : "drainSegmentFlowing",
+            "scope" : "SERVER_SCOPE",
+            "type" : "ATTRIBUTE"
+          }
+        },
+        "filterSegmentFlowing" : {
+          "defaultValue" : "false",
+          "refEntityKey" : {
+            "key" : "filterSegmentFlowing",
+            "scope" : "SERVER_SCOPE",
+            "type" : "ATTRIBUTE"
+          }
+        },
+        "heatPumpOutgoingValveOpened" : {
+          "defaultValue" : "0",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe24e4a0-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "opened",
+            "type" : "TS_LATEST"
+          }
+        },
+        "heatSegmentFlowing" : {
+          "defaultValue" : "false",
+          "refEntityKey" : {
+            "key" : "heatSegmentFlowing",
+            "scope" : "SERVER_SCOPE",
+            "type" : "ATTRIBUTE"
+          }
+        },
+        "throughpassValveOpened" : {
+          "defaultValue" : "0",
+          "refEntityId" : {
+            "entityType" : "DEVICE",
+            "id" : "fe172900-1b8f-11f1-92f4-eb31fa0c4934"
+          },
+          "refEntityKey" : {
+            "key" : "opened",
+            "type" : "TS_LATEST"
+          }
+        }
+      },
+      "expression" : "var phFilterSegmentFlowing = \n    (filterSegmentFlowing && !drainSegmentFlowing && throughpassValveOpened == 1) ||\n    (heatSegmentFlowing && heatPumpOutgoingValveOpened == 1);\n\nreturn {\n    \"phFilterSegmentFlowing\": phFilterSegmentFlowing\n};",
+      "output" : {
+        "type" : "ATTRIBUTES",
+        "scope" : "SERVER_SCOPE",
+        "strategy" : {
+          "type" : "RULE_CHAIN"
+        }
+      }
+    },
+    "configurationVersion" : 0,
+    "debugSettings" : {
+      "allEnabled" : false,
+      "allEnabledUntil" : 1773044969226,
+      "failuresEnabled" : true
+    },
+    "name" : "PH Filter Segment Flowing",
+    "tenantId" : {
+      "entityType" : "TENANT",
+      "id" : "3e671e50-3935-11ef-b492-e3e7cf2be7ec"
+    },
+    "type" : "SCRIPT"
+  } ]
+}

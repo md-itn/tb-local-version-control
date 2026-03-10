@@ -1,0 +1,31 @@
+{
+  "entityType" : "AI_MODEL",
+  "entity" : {
+    "configuration" : {
+      "contextLength" : null,
+      "maxOutputTokens" : null,
+      "maxRetries" : null,
+      "modelId" : "gemma3:1b",
+      "modelType" : "CHAT",
+      "providerConfig" : {
+        "auth" : {
+          "type" : "BASIC",
+          "password" : "password",
+          "username" : "admin"
+        },
+        "baseUrl" : "http://localhost:8880"
+      },
+      "provider" : "OLLAMA",
+      "temperature" : null,
+      "timeoutSeconds" : null,
+      "topK" : null,
+      "topP" : null
+    },
+    "externalId" : null,
+    "name" : "Ollama Local",
+    "id" : {
+      "entityType" : "AI_MODEL",
+      "id" : "a14ff8d0-b34a-11f0-a216-61b40e8dde41"
+    }
+  }
+}

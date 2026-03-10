@@ -1,0 +1,44 @@
+{
+  "entityType" : "CUSTOMER",
+  "entity" : {
+    "additionalInfo" : {
+      "description" : "",
+      "allowWhiteLabeling" : true,
+      "homeDashboardId" : null,
+      "homeDashboardHideToolbar" : true
+    },
+    "address" : null,
+    "address2" : null,
+    "city" : null,
+    "country" : null,
+    "customMenuId" : null,
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "26f8c9c0-f546-11f0-9f53-797fd69afb0c"
+    },
+    "email" : null,
+    "externalId" : null,
+    "id" : {
+      "entityType" : "CUSTOMER",
+      "id" : "2fc57170-f546-11f0-9f53-797fd69afb0c"
+    },
+    "name" : "Gebäude N1",
+    "ownerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "26f8c9c0-f546-11f0-9f53-797fd69afb0c"
+    },
+    "parentCustomerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "26f8c9c0-f546-11f0-9f53-797fd69afb0c"
+    },
+    "phone" : null,
+    "state" : null,
+    "title" : "Gebäude N1",
+    "zip" : null
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ ]
+}

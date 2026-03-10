@@ -1,0 +1,475 @@
+{
+  "entityType" : "RULE_CHAIN",
+  "entity" : {
+    "additionalInfo" : {
+      "description" : ""
+    },
+    "configuration" : null,
+    "debugMode" : false,
+    "externalId" : null,
+    "firstRuleNodeId" : {
+      "entityType" : "RULE_NODE",
+      "id" : "9f43acd0-b665-11f0-a010-4f899305db47"
+    },
+    "id" : {
+      "entityType" : "RULE_CHAIN",
+      "id" : "9f33f560-b665-11f0-a010-4f899305db47"
+    },
+    "name" : "Equipment Health Analysis",
+    "root" : false,
+    "type" : "CORE"
+  },
+  "metaData" : {
+    "connections" : [ {
+      "fromIndex" : 2,
+      "toIndex" : 1,
+      "type" : "Post attributes"
+    }, {
+      "fromIndex" : 2,
+      "toIndex" : 3,
+      "type" : "RPC Request from Device"
+    }, {
+      "fromIndex" : 2,
+      "toIndex" : 4,
+      "type" : "Other"
+    }, {
+      "fromIndex" : 2,
+      "toIndex" : 5,
+      "type" : "RPC Request to Device"
+    }, {
+      "fromIndex" : 2,
+      "toIndex" : 7,
+      "type" : "Post telemetry"
+    }, {
+      "fromIndex" : 6,
+      "toIndex" : 2,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 7,
+      "toIndex" : 0,
+      "type" : "False"
+    }, {
+      "fromIndex" : 7,
+      "toIndex" : 8,
+      "type" : "True"
+    }, {
+      "fromIndex" : 8,
+      "toIndex" : 9,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 8,
+      "toIndex" : 12,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 9,
+      "toIndex" : 10,
+      "type" : "Success"
+    }, {
+      "fromIndex" : 10,
+      "toIndex" : 11,
+      "type" : "True"
+    }, {
+      "fromIndex" : 12,
+      "toIndex" : 0,
+      "type" : "Success"
+    } ],
+    "firstNodeIndex" : 6,
+    "nodes" : [ {
+      "additionalInfo" : {
+        "layoutX" : 1204,
+        "layoutY" : 133
+      },
+      "configuration" : {
+        "defaultTTL" : 0,
+        "useServerTs" : false,
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        }
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : null,
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f424d40-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "Save Timeseries",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgTimeseriesNode"
+    }, {
+      "additionalInfo" : {
+        "layoutX" : 710,
+        "layoutY" : 91
+      },
+      "configuration" : {
+        "processingSettings" : {
+          "type" : "ON_EVERY_MESSAGE"
+        },
+        "scope" : "CLIENT_SCOPE",
+        "notifyDevice" : false,
+        "sendAttributesUpdatedNotification" : false,
+        "updateAttributesOnlyOnValueChange" : true
+      },
+      "configurationVersion" : 3,
+      "createdTime" : 0,
+      "debugSettings" : null,
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f429b60-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "Save Client Attributes",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.telemetry.TbMsgAttributesNode"
+    }, {
+      "additionalInfo" : {
+        "layoutX" : 373,
+        "layoutY" : 311
+      },
+      "configuration" : {
+        "version" : 0
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : null,
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f42c271-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "Message Type Switch",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbMsgTypeSwitchNode"
+    }, {
+      "additionalInfo" : {
+        "layoutX" : 703,
+        "layoutY" : 385
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "jsScript" : "return '\\nIncoming message:\\n' + JSON.stringify(msg) + '\\nIncoming metadata:\\n' + JSON.stringify(metadata);",
+        "tbelScript" : "return '\\nIncoming message:\\n' + JSON.stringify(msg) + '\\nIncoming metadata:\\n' + JSON.stringify(metadata);"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : null,
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f431090-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "Log RPC from Device",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbLogNode"
+    }, {
+      "additionalInfo" : {
+        "layoutX" : 702,
+        "layoutY" : 446
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "jsScript" : "return '\\nIncoming message:\\n' + JSON.stringify(msg) + '\\nIncoming metadata:\\n' + JSON.stringify(metadata);",
+        "tbelScript" : "return '\\nIncoming message:\\n' + JSON.stringify(msg) + '\\nIncoming metadata:\\n' + JSON.stringify(metadata);"
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : null,
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f4337a0-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "Log Other",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbLogNode"
+    }, {
+      "additionalInfo" : {
+        "layoutX" : 701,
+        "layoutY" : 509
+      },
+      "configuration" : {
+        "timeoutInSeconds" : 60
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : null,
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f435eb0-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "RPC Call Request",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.rpc.TbSendRPCRequestNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 73,
+        "layoutY" : 307
+      },
+      "configuration" : {
+        "persistAlarmRulesState" : false,
+        "fetchAlarmRulesStateOnStart" : false
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : null,
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f43acd0-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "Device Profile Node",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.profile.TbDeviceProfileNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 703,
+        "layoutY" : 256
+      },
+      "configuration" : {
+        "messageNames" : [ "vibrationRecords", "temperatureRecords", "acousticDevRecords" ],
+        "metadataNames" : [ ],
+        "checkAllKeys" : true
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : null,
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f43faf0-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "Rolling data present?",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbCheckMessageNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 990,
+        "layoutY" : 350
+      },
+      "configuration" : {
+        "interval" : 5,
+        "strategy" : "LAST",
+        "maxPendingMsgs" : 100,
+        "maxRetries" : 3
+      },
+      "configurationVersion" : 1,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 0,
+        "failuresEnabled" : false
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f447020-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "Deduplicate API calls",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.deduplication.TbMsgDeduplicationNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 990,
+        "layoutY" : 436
+      },
+      "configuration" : {
+        "modelId" : {
+          "entityType" : "AI_MODEL",
+          "id" : "a50c0fc0-e579-11f0-be85-29db3b9b7f7a"
+        },
+        "systemPrompt" : "You are an AI-powered predictive maintenance assistant. \nYour task is to process raw sensor readings from industrial equipment, detect early signs of mechanical issues, and generate a concise, plain-language summary for maintenance teams and indicate whether a anomaly is present.\n\n- Input data will include time-stamped readings for vibration (mm/s), temperature (°C), and acoustic signature (Hz spectrum).  \n- The AI should analyze the data against provided reference baselines and past incident patterns (included in this prompt).  \n- Detect anomalies such as bearing wear, misalignment, overheating, or imbalance. And return only a short name for the Alarm. \n- Provide always clear 2–3 sentence summary describing the detected condition, urgency, and recommended next step.  \n- Avoid raw data repetition; focus on actionable insights.  \n\nDo not include any text, explanations, or markdown formatting before or after the JSON output.",
+        "userPrompt" : "Here are the latest readings from ${deviceName}:\n\n$[*]\n\nAnalyze the data using the reference baselines and incident patterns, and provide a concise, plain-language maintenance summary.\n\nReference Baselines:  \n- Vibration: ≤ 4.5 mm/s is normal, 4.5–7.1 mm/s is warning, > 7.1 mm/s is critical.  \n- Temperature: ≤ 75°C normal, 75–85°C warning, > 85°C critical.  \n- Acoustic patterns: deviations > 15% from baseline frequencies indicate abnormal operation.  \n\nPast Incident Patterns:  \n1. Gradual increase in vibration + temperature spike → bearing wear.  \n2. Sudden vibration spike without temperature change → misalignment.  \n3. Irregular acoustic patterns + rising vibration → imbalance.\n4. Empty data arrays→ no data.\n\nIf no anomaly detected - return empty JSON object",
+        "resourceIds" : null,
+        "responseFormat" : {
+          "type" : "JSON_SCHEMA",
+          "schema" : {
+            "$schema" : "http://json-schema.org/draft-07/schema#",
+            "title" : "IndustrialEquipmentHealthAnalysis",
+            "type" : "object",
+            "properties" : {
+              "anomaly" : {
+                "type" : "string",
+                "description" : "A short label or category for the detected anomaly, e.g., 'Bearing Wear' or 'Misalignment'."
+              },
+              "summary" : {
+                "type" : "string",
+                "description" : "A human-readable summary describing the current equipment health and recommended actions."
+              }
+            },
+            "additionalProperties" : false
+          }
+        },
+        "timeoutSeconds" : 60,
+        "forceAck" : true
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 1767102315840,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f6083a0-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "AI request",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.ai.TbAiNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 986,
+        "layoutY" : 515
+      },
+      "configuration" : {
+        "messageNames" : [ "anomaly" ],
+        "metadataNames" : [ ],
+        "checkAllKeys" : true
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 1764151326884,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f60aab0-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "Anomaly detected?",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.filter.TbCheckMessageNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 990,
+        "layoutY" : 588
+      },
+      "configuration" : {
+        "scriptLang" : "TBEL",
+        "alarmDetailsBuildJs" : "var details = {};\nif (metadata.prevAlarmDetails) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    delete metadata.prevAlarmDetails;\n    //now metadata is the same as it comes IN this rule node\n}\n\n\nreturn details;",
+        "alarmDetailsBuildTbel" : "var details = {};\nif (metadata.prevAlarmDetails != null) {\n    details = JSON.parse(metadata.prevAlarmDetails);\n    //remove prevAlarmDetails from metadata\n    metadata.remove('prevAlarmDetails');\n    //now metadata is the same as it comes IN this rule node\n}\n\ndetails.msg = msg.summary;\n\nreturn details;",
+        "useMessageAlarmData" : false,
+        "overwriteAlarmDetails" : false,
+        "alarmType" : "$[anomaly]",
+        "severity" : "CRITICAL",
+        "propagate" : false,
+        "relationTypes" : [ ],
+        "propagateToOwner" : false,
+        "propagateToTenant" : false,
+        "dynamicSeverity" : false
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 1761922318053,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9f611fe0-b665-11f0-a010-4f899305db47"
+      },
+      "name" : "Anomaly Alarm",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.action.TbCreateAlarmNode"
+    }, {
+      "additionalInfo" : {
+        "description" : "",
+        "layoutX" : 1273,
+        "layoutY" : 349
+      },
+      "configuration" : {
+        "modelId" : {
+          "entityType" : "AI_MODEL",
+          "id" : "a50c0fc0-e579-11f0-be85-29db3b9b7f7a"
+        },
+        "systemPrompt" : "You are a helpful AI assistant. Your primary function is to process the user's request and respond with a valid JSON object. Do not include any text, explanations, or markdown formatting before or after the JSON output.",
+        "userPrompt" : "Take the data an compute forecasting for the next message. Don't return empty JSON outputs.\n\nReference Baselines (Values have to be within the given ranges):  \n- Vibration: ≤ 4.5 mm/s is normal, 4.5–7.1 mm/s is warning, > 7.1 mm/s is critical.  \n- Temperature: ≤ 75°C normal, 75–85°C warning, > 85°C critical.  \n- Acoustic patterns: deviations > 15% from baseline frequencies indicate abnormal operation.",
+        "resourceIds" : null,
+        "responseFormat" : {
+          "type" : "JSON_SCHEMA",
+          "schema" : {
+            "$schema" : "http://json-schema.org/draft-07/schema#",
+            "title" : "IndustrialEquipmentHealthAnalysis",
+            "type" : "object",
+            "properties" : {
+              "vibration_forecast" : {
+                "type" : "integer",
+                "description" : "Forecasted Vibration"
+              },
+              "temperature_forecast" : {
+                "type" : "integer",
+                "description" : "Forecasted Temperature"
+              },
+              "acoustic_forecast" : {
+                "type" : "integer",
+                "description" : "Forecasted Acoustic"
+              }
+            },
+            "additionalProperties" : false
+          }
+        },
+        "timeoutSeconds" : 300,
+        "forceAck" : true
+      },
+      "configurationVersion" : 0,
+      "createdTime" : 0,
+      "debugSettings" : {
+        "allEnabled" : false,
+        "allEnabledUntil" : 1767104007894,
+        "failuresEnabled" : true
+      },
+      "externalId" : null,
+      "id" : {
+        "entityType" : "RULE_NODE",
+        "id" : "9526a660-e583-11f0-9f53-797fd69afb0c"
+      },
+      "name" : "AI Forecast",
+      "queueName" : null,
+      "ruleChainId" : null,
+      "singletonMode" : false,
+      "type" : "org.thingsboard.rule.engine.ai.TbAiNode"
+    } ],
+    "ruleChainConnections" : null
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

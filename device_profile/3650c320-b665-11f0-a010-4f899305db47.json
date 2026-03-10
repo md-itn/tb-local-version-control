@@ -1,0 +1,95 @@
+{
+  "entityType" : "DEVICE_PROFILE",
+  "entity" : {
+    "default" : false,
+    "defaultDashboardId" : null,
+    "defaultEdgeRuleChainId" : null,
+    "defaultQueueName" : null,
+    "defaultRuleChainId" : {
+      "entityType" : "RULE_CHAIN",
+      "id" : "9f33f560-b665-11f0-a010-4f899305db47"
+    },
+    "description" : "",
+    "externalId" : null,
+    "firmwareId" : null,
+    "id" : {
+      "entityType" : "DEVICE_PROFILE",
+      "id" : "3650c320-b665-11f0-a010-4f899305db47"
+    },
+    "image" : null,
+    "name" : "EquipmentSensor",
+    "profileData" : {
+      "alarms" : null,
+      "configuration" : {
+        "type" : "DEFAULT"
+      },
+      "provisionConfiguration" : {
+        "type" : "DISABLED",
+        "provisionDeviceSecret" : null
+      },
+      "transportConfiguration" : {
+        "type" : "DEFAULT"
+      }
+    },
+    "provisionDeviceKey" : null,
+    "provisionType" : "DISABLED",
+    "softwareId" : null,
+    "transportType" : "DEFAULT",
+    "type" : "DEFAULT"
+  },
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  },
+  "calculatedFields" : [ {
+    "configuration" : {
+      "type" : "SCRIPT",
+      "arguments" : {
+        "acousticDevRecords" : {
+          "limit" : 100,
+          "refEntityKey" : {
+            "key" : "acousticDev",
+            "type" : "TS_ROLLING"
+          },
+          "timeWindow" : 86400000
+        },
+        "temperatureRecords" : {
+          "limit" : 100,
+          "refEntityKey" : {
+            "key" : "temperature",
+            "type" : "TS_ROLLING"
+          },
+          "timeWindow" : 86400000
+        },
+        "vibrationRecords" : {
+          "limit" : 100,
+          "refEntityKey" : {
+            "key" : "vibration",
+            "type" : "TS_ROLLING"
+          },
+          "timeWindow" : 86400000
+        }
+      },
+      "expression" : "// Sample script to output raw values of the rolling arguments;\nreturn {\n    \"acousticDevRecords\": acousticDevRecords,\n    \"temperatureRecords\": temperatureRecords,\n    \"vibrationRecords\": vibrationRecords\n};",
+      "output" : {
+        "type" : "TIME_SERIES",
+        "name" : "",
+        "strategy" : {
+          "type" : "RULE_CHAIN"
+        }
+      }
+    },
+    "configurationVersion" : 0,
+    "debugSettings" : {
+      "allEnabled" : false,
+      "allEnabledUntil" : 1761922404560,
+      "failuresEnabled" : true
+    },
+    "name" : "RollingWindowRecords",
+    "tenantId" : {
+      "entityType" : "TENANT",
+      "id" : "3e671e50-3935-11ef-b492-e3e7cf2be7ec"
+    },
+    "type" : "SCRIPT"
+  } ]
+}

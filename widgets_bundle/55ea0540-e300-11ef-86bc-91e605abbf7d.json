@@ -1,0 +1,22 @@
+{
+  "entityType" : "WIDGETS_BUNDLE",
+  "entity" : {
+    "alias" : "custom_scada_widgets",
+    "description" : null,
+    "externalId" : null,
+    "id" : {
+      "entityType" : "WIDGETS_BUNDLE",
+      "id" : "55ea0540-e300-11ef-86bc-91e605abbf7d"
+    },
+    "image" : null,
+    "name" : "Custom SCADA Widgets",
+    "order" : null,
+    "scada" : true,
+    "title" : "Custom SCADA Widgets"
+  },
+  "fqns" : [ ],
+  "relations" : [ ],
+  "attributes" : {
+    "SERVER_SCOPE" : [ ]
+  }
+}

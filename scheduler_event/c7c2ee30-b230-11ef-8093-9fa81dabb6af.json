@@ -1,0 +1,38 @@
+{
+  "entityType" : "SCHEDULER_EVENT",
+  "entity" : {
+    "additionalInfo" : null,
+    "configuration" : {
+      "msgType" : "START_IRRIGATION",
+      "msgBody" : {
+        "volumeInLitters" : 1000
+      }
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "13814000-1dd2-11b2-8080-808080808080"
+    },
+    "enabled" : true,
+    "externalId" : null,
+    "id" : {
+      "entityType" : "SCHEDULER_EVENT",
+      "id" : "c7c2ee30-b230-11ef-8093-9fa81dabb6af"
+    },
+    "name" : "test plan",
+    "originatorId" : {
+      "entityType" : "ASSET",
+      "id" : "e2661941-44eb-11ef-b7e1-3f9d37836d19"
+    },
+    "ownerId" : null,
+    "schedule" : {
+      "timezone" : "Europe/Berlin",
+      "startTime" : 1733266800000,
+      "repeat" : {
+        "type" : "WEEKLY",
+        "endsOn" : 1733698800000,
+        "repeatOn" : [ 1, 2, 3, 4, 5 ]
+      }
+    },
+    "type" : "START_IRRIGATION"
+  }
+}

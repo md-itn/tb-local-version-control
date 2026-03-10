@@ -1,0 +1,33 @@
+{
+  "entityType" : "SCHEDULER_EVENT",
+  "entity" : {
+    "additionalInfo" : null,
+    "configuration" : {
+      "msgType" : "START_IRRIGATION",
+      "msgBody" : {
+        "durationInMinutes" : 30
+      }
+    },
+    "customerId" : {
+      "entityType" : "CUSTOMER",
+      "id" : "13814000-1dd2-11b2-8080-808080808080"
+    },
+    "enabled" : true,
+    "externalId" : null,
+    "id" : {
+      "entityType" : "SCHEDULER_EVENT",
+      "id" : "1ef0bc50-44fe-11ef-b7e1-3f9d37836d19"
+    },
+    "name" : "Test 123",
+    "originatorId" : {
+      "entityType" : "ASSET",
+      "id" : "e2705270-44eb-11ef-b7e1-3f9d37836d19"
+    },
+    "ownerId" : null,
+    "schedule" : {
+      "timezone" : "Europe/Berlin",
+      "startTime" : 1721253600000
+    },
+    "type" : "START_IRRIGATION"
+  }
+}
